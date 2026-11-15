@@ -7,10 +7,23 @@ meetup: https://app.evento.so/e/evt_hY6BhUSvT7zbsZ1b
 
 ## Avisos
 
-* Respeite a privacidade dos participantes.
-* Os meetups nunca são gravados. Queremos todos à vontade para participar e discutir os assuntos programados, de forma anônima se assim o desejarem.
-* Perguntas básicas e contrapontos técnicos são bem-vindos.
+* Entrem nos grupos para ajudar na curadoria dos encontros:
+    * [Signal](https://signal.group/#CjQKIPJaUrudcX_kc5-bF7bfxzRPTgrf8ITVcwRbPoHVihBOEhBWjMit5DtRoVGqs_qZl_PW)
+* Sigam o Brasília BitDevs:
+    * [Twitter](https://twitter.com/BitDevsBSB)
+    * Nostr: [npub1gttp04qscpuau2220hpave59dxtjj4put900gxw3y5jje7ugkzcqgml8r4](https://njump.me/npub1gttp04qscpuau2220hpave59dxtjj4put900gxw3y5jje7ugkzcqgml8r4)
+
 * Novos temas podem ser sugeridos nos [issues do GitHub](https://github.com/ClubeBitcoinUnB/bitdevs.bsb.br/issues).
+* Respeite a privacidade dos participantes.
+* Os meetups nunca são gravados. Queremos todos a vontade para participar e discutir os assuntos programados, de forma anônima se assim o desejarem.
+* Jabás:
+  * [Livro - 101 Perguntas sobre Bitcoin](https://bitcoin101.site)
+  * [Clube Bitcoin UnB](https://x.com/ClubeBitcoinUnB)
+  * [Curso de Bitcoin do Edil](https://www.youtube.com/watch?v=gCgdCgyHFqw&list=PLfdR3_dt2rbexb-ohbaLLzAuNAp7Ypt8u)
+
+## Agradecimentos
+
+* Agradecemos à Vinteum por patrocinar as comidas e bebidas.
 
 ## Cronograma
 
