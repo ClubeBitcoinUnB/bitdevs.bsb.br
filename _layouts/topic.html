@@ -1,0 +1,45 @@
+---
+layout: default
+---
+{% assign topic = site.data.topic_index.topics[page.slug] %}
+{% assign discussions = topic.discussions %}
+<section>
+    <div class="Post Topic">
+        <h1 class="Post-title">{{ page.title }}</h1>
+        <div class="Post-info">
+            {% for category in page.categories %}
+                <span><a href="{{ '/topics/' | relative_url }}#{{ category | slugify }}">{{ category }}</a></span>
+            {% endfor %}
+        </div>
+        <div class="Post-content">{{ content }}</div>
+
+        <h2>
+            Discutido em {{ discussions.size }}
+            {% if discussions.size == 1 %}encontro{% else %}encontros{% endif %}
+        </h2>
+        {% for discussion in discussions %}
+            <div class="Topic-discussion">
+                <div class="Home-posts-post">
+                    <span class="Home-posts-post-date">{{ discussion.date | date_to_string }}</span>
+                    <span class="Home-posts-post-arrow">&raquo;</span>
+                    <a href="{{ discussion.url | relative_url }}">{{ discussion.title }}</a>
+                </div>
+                <ul>
+                    {% for item in discussion.items %}
+                        <li>{{ item }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+        {% endfor %}
+
+        {% if page.see_also %}
+            <h2>Veja também</h2>
+            <ul>
+                {% for slug in page.see_also %}
+                    {% assign related = site.data.topic_index.topics[slug] %}
+                    <li><a href="{{ related.url | relative_url }}">{{ related.title }}</a></li>
+                {% endfor %}
+            </ul>
+        {% endif %}
+    </div>
+</section>

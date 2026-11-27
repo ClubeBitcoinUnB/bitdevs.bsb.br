@@ -1,0 +1,24 @@
+---
+layout: default
+title: Tópicos
+permalink: /topics/
+---
+<div class="Home">
+    <p class="Home-about">
+        Tudo o que já discutimos nos seminários, organizado por assunto. Cada tópico reúne os itens de
+        todos os encontros em que ele apareceu.
+    </p>
+
+    {% for category in site.data.topic_index.categories %}
+        <div class="Home-posts" id="{{ category.id }}">
+            <h2 class="Home-posts-title">{{ category.name }}</h2>
+            {% for slug in category.topics %}
+                {% assign topic = site.data.topic_index.topics[slug] %}
+                <div class="Home-posts-post">
+                    <a class="Home-posts-post-title" href="{{ topic.url | relative_url }}">{{ topic.title }}</a>
+                    <span class="Home-posts-post-date">({{ topic.discussions.size }})</span>
+                </div>
+            {% endfor %}
+        </div>
+    {% endfor %}
+</div>

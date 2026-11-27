@@ -3,6 +3,7 @@ tagline: "Brasília BitDevs é uma comunidade para aqueles interessados em discu
 
 menu:
   - { name: "Eventos", url: "/events" }
+  - { name: "Tópicos", url: "/topics/" }
   - {
       name: "Meetup",
       url: "https://www.meetup.com/pt-BR/brasilia-bitcoin/",
