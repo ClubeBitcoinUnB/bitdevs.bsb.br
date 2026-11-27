@@ -1,6 +1,6 @@
 ---
 title: "Channel factories e payment pools"
-categories: ["Lightning Network", "Layer 2"]
+categories: ["Lightning e L2"]
 aliases: ["channel factory", "channel factories", "factories", "SuperScalar", "timeout tree", "payment pool", "CoinPool"]
 see_also: ["ark", "ln-symmetry", "covenants"]
 ---

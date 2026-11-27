@@ -1,6 +1,6 @@
 ---
 title: "Pathfinding"
-categories: ["Lightning Network"]
+categories: ["Lightning e L2"]
 aliases: ["pathfinding", "payment reliability", "probabilidade de pagamentos"]
 see_also: ["gossip"]
 ---

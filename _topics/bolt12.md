@@ -1,6 +1,6 @@
 ---
 title: "Offers (BOLT12)"
-categories: ["Lightning Network"]
+categories: ["Lightning e L2"]
 aliases: ["BOLT 12"]
 see_also: ["onion-messages", "bip353", "lightning-address"]
 ---

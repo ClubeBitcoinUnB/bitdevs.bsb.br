@@ -1,6 +1,6 @@
 ---
 title: "Dual funding"
-categories: ["Lightning Network"]
+categories: ["Lightning e L2"]
 aliases: ["dual funding", "dual funded"]
 see_also: ["splicing", "lsp"]
 ---

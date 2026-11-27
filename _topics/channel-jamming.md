@@ -1,6 +1,6 @@
 ---
 title: "Channel jamming"
-categories: ["Lightning Network", "Segurança"]
+categories: ["Lightning e L2", "Segurança"]
 aliases: ["jamming", "spam prevention"]
 ---
 

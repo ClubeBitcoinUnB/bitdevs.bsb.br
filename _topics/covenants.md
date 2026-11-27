@@ -1,7 +1,7 @@
 ---
 title: "Covenants"
 categories: ["Script e covenants", "Consenso e soft forks"]
-aliases: ["covenant", "LNHance"]
+aliases: ["covenant", "LNHance", "BIP 442", "BIP 448", "OP_PAIRCOMMIT", "OP_TEMPLATEHASH"]
 see_also: ["op-checktemplateverify", "op-checksigfromstack", "op-cat", "vaults", "great-script-restoration"]
 ---
 

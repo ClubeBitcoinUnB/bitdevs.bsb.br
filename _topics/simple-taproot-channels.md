@@ -1,6 +1,6 @@
 ---
 title: "Canais Taproot"
-categories: ["Lightning Network"]
+categories: ["Lightning e L2"]
 aliases: ["taproot channel"]
 see_also: ["taproot", "musig2"]
 ---

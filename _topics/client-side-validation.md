@@ -1,6 +1,6 @@
 ---
 title: "Validação no cliente (CSV)"
-categories: ["Layer 2", "Privacidade"]
+categories: ["Lightning e L2", "Privacidade"]
 aliases: ["client-side validation", "client side validation", "client-side smart contract", "Shielded CSV", "Shielded Bitcoin", "validação no cliente"]
 case_sensitive_aliases: ["RGB"]
 see_also: ["taproot-assets", "zero-knowledge"]

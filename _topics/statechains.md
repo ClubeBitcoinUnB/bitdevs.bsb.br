@@ -1,6 +1,6 @@
 ---
 title: "Statechains"
-categories: ["Layer 2"]
+categories: ["Lightning e L2"]
 aliases: ["statechain", "Mercury Layer", "Lightspark", "SparkStalker"]
 case_sensitive_aliases: ["Spark"]
 see_also: ["ark"]

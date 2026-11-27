@@ -1,6 +1,6 @@
 ---
 title: "Lightning Address e LNURL"
-categories: ["Lightning Network"]
+categories: ["Lightning e L2"]
 aliases: ["Lightning Address", "LNURL"]
 see_also: ["bolt12", "bip353"]
 ---

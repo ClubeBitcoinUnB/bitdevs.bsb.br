@@ -1,0 +1,1097 @@
+{
+  "1": {
+    "title": "BIP Purpose and Guidelines",
+    "layer": "Process",
+    "file": "bip-0001.mediawiki"
+  },
+  "2": {
+    "title": "BIP process, revised",
+    "layer": "Process",
+    "file": "bip-0002.mediawiki"
+  },
+  "3": {
+    "title": "Updated BIP Process",
+    "layer": "Process",
+    "file": "bip-0003.md"
+  },
+  "8": {
+    "title": "Version bits with lock-in by height",
+    "layer": "Informational",
+    "file": "bip-0008.mediawiki"
+  },
+  "9": {
+    "title": "Version bits with timeout and delay",
+    "layer": "Informational",
+    "file": "bip-0009.mediawiki"
+  },
+  "10": {
+    "title": "Multi-Sig Transaction Distribution",
+    "layer": "Applications",
+    "file": "bip-0010.mediawiki"
+  },
+  "11": {
+    "title": "M-of-N Standard Transactions",
+    "layer": "Applications",
+    "file": "bip-0011.mediawiki"
+  },
+  "12": {
+    "title": "OP_EVAL",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0012.mediawiki"
+  },
+  "13": {
+    "title": "Address Format for pay-to-script-hash",
+    "layer": "Applications",
+    "file": "bip-0013.mediawiki"
+  },
+  "14": {
+    "title": "Protocol Version and User Agent",
+    "layer": "Peer Services",
+    "file": "bip-0014.mediawiki"
+  },
+  "15": {
+    "title": "Aliases",
+    "layer": "Applications",
+    "file": "bip-0015.mediawiki"
+  },
+  "16": {
+    "title": "Pay to Script Hash",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0016.mediawiki"
+  },
+  "17": {
+    "title": "OP_CHECKHASHVERIFY (CHV)",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0017.mediawiki"
+  },
+  "18": {
+    "title": "hashScriptCheck",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0018.mediawiki"
+  },
+  "19": {
+    "title": "M-of-N Standard Transactions (Low SigOp)",
+    "layer": "Applications",
+    "file": "bip-0019.mediawiki"
+  },
+  "20": {
+    "title": "URI Scheme",
+    "layer": "Applications",
+    "file": "bip-0020.mediawiki"
+  },
+  "21": {
+    "title": "URI Scheme",
+    "layer": "Applications",
+    "file": "bip-0021.mediawiki"
+  },
+  "22": {
+    "title": "getblocktemplate - Fundamentals",
+    "layer": "API/RPC",
+    "file": "bip-0022.mediawiki"
+  },
+  "23": {
+    "title": "getblocktemplate - Pooled Mining",
+    "layer": "API/RPC",
+    "file": "bip-0023.mediawiki"
+  },
+  "30": {
+    "title": "Duplicate transactions",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0030.mediawiki"
+  },
+  "31": {
+    "title": "Pong message",
+    "layer": "Peer Services",
+    "file": "bip-0031.mediawiki"
+  },
+  "32": {
+    "title": "Hierarchical Deterministic Wallets",
+    "layer": "Applications",
+    "file": "bip-0032.mediawiki"
+  },
+  "33": {
+    "title": "Stratized Nodes",
+    "layer": "Peer Services",
+    "file": "bip-0033.mediawiki"
+  },
+  "34": {
+    "title": "Block v2, Height in Coinbase",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0034.mediawiki"
+  },
+  "35": {
+    "title": "mempool message",
+    "layer": "Peer Services",
+    "file": "bip-0035.mediawiki"
+  },
+  "36": {
+    "title": "Custom Services",
+    "layer": "Peer Services",
+    "file": "bip-0036.mediawiki"
+  },
+  "37": {
+    "title": "Connection Bloom filtering",
+    "layer": "Peer Services",
+    "file": "bip-0037.mediawiki"
+  },
+  "38": {
+    "title": "Passphrase-protected private key",
+    "layer": "Applications",
+    "file": "bip-0038.mediawiki"
+  },
+  "39": {
+    "title": "Mnemonic code for generating deterministic keys",
+    "layer": "Applications",
+    "file": "bip-0039.mediawiki"
+  },
+  "42": {
+    "title": "A finite monetary supply for Bitcoin",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0042.mediawiki"
+  },
+  "43": {
+    "title": "Purpose Field for Deterministic Wallets",
+    "layer": "Applications",
+    "file": "bip-0043.mediawiki"
+  },
+  "44": {
+    "title": "Multi-Account Hierarchy for Deterministic Wallets",
+    "layer": "Applications",
+    "file": "bip-0044.mediawiki"
+  },
+  "45": {
+    "title": "Structure for Deterministic P2SH Multisignature Wallets",
+    "layer": "Applications",
+    "file": "bip-0045.mediawiki"
+  },
+  "46": {
+    "title": "Address Scheme for Timelocked Fidelity Bonds",
+    "layer": "Applications",
+    "file": "bip-0046.mediawiki"
+  },
+  "47": {
+    "title": "Reusable Payment Codes for Hierarchical Deterministic Wallets",
+    "layer": "Applications",
+    "file": "bip-0047.mediawiki"
+  },
+  "48": {
+    "title": "Multi-Script Hierarchy for Multi-Sig Wallets",
+    "layer": "Applications",
+    "file": "bip-0048.mediawiki"
+  },
+  "49": {
+    "title": "Derivation scheme for P2WPKH-nested-in-P2SH based accounts",
+    "layer": "Applications",
+    "file": "bip-0049.mediawiki"
+  },
+  "50": {
+    "title": "March 2013 Chain Fork Post-Mortem",
+    "layer": "Informational",
+    "file": "bip-0050.mediawiki"
+  },
+  "52": {
+    "title": "Durable, Low Energy Bitcoin PoW",
+    "layer": "Consensus (hard fork)",
+    "file": "bip-0052.mediawiki"
+  },
+  "53": {
+    "title": "Disallow 64-byte transactions",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0053.mediawiki"
+  },
+  "54": {
+    "title": "Consensus Cleanup",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0054.md"
+  },
+  "60": {
+    "title": "Fixed Length \"version\" Message (Relay-Transactions Field)",
+    "layer": "Peer Services",
+    "file": "bip-0060.mediawiki"
+  },
+  "61": {
+    "title": "Reject P2P message",
+    "layer": "Peer Services",
+    "file": "bip-0061.mediawiki"
+  },
+  "62": {
+    "title": "Dealing with malleability",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0062.mediawiki"
+  },
+  "64": {
+    "title": "getutxo message",
+    "layer": "Peer Services",
+    "file": "bip-0064.mediawiki"
+  },
+  "65": {
+    "title": "OP_CHECKLOCKTIMEVERIFY",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0065.mediawiki"
+  },
+  "66": {
+    "title": "Strict DER signatures",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0066.mediawiki"
+  },
+  "67": {
+    "title": "Deterministic Pay-to-script-hash multi-signature addresses through public key sorting",
+    "layer": "Applications",
+    "file": "bip-0067.mediawiki"
+  },
+  "68": {
+    "title": "Relative lock-time using consensus-enforced sequence numbers",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0068.mediawiki"
+  },
+  "69": {
+    "title": "Lexicographical Indexing of Transaction Inputs and Outputs",
+    "layer": "Applications",
+    "file": "bip-0069.mediawiki"
+  },
+  "70": {
+    "title": "Payment Protocol",
+    "layer": "Applications",
+    "file": "bip-0070.mediawiki"
+  },
+  "71": {
+    "title": "Payment Protocol MIME types",
+    "layer": "Applications",
+    "file": "bip-0071.mediawiki"
+  },
+  "72": {
+    "title": "bitcoin: uri extensions for Payment Protocol",
+    "layer": "Applications",
+    "file": "bip-0072.mediawiki"
+  },
+  "73": {
+    "title": "Use \"Accept\" header for response type negotiation with Payment Request URLs",
+    "layer": "Applications",
+    "file": "bip-0073.mediawiki"
+  },
+  "74": {
+    "title": "Allow zero value OP_RETURN in Payment Protocol",
+    "layer": "Applications",
+    "file": "bip-0074.mediawiki"
+  },
+  "75": {
+    "title": "Out of Band Address Exchange using Payment Protocol Encryption",
+    "layer": "Applications",
+    "file": "bip-0075.mediawiki"
+  },
+  "77": {
+    "title": "Async Payjoin",
+    "layer": "Applications",
+    "file": "bip-0077.md"
+  },
+  "78": {
+    "title": "A Simple Payjoin Proposal",
+    "layer": "Applications",
+    "file": "bip-0078.mediawiki"
+  },
+  "79": {
+    "title": "Bustapay :: a practical coinjoin protocol",
+    "layer": "Applications",
+    "file": "bip-0079.mediawiki"
+  },
+  "80": {
+    "title": "Hierarchy for Non-Colored Voting Pool Deterministic Multisig Wallets",
+    "layer": "Informational",
+    "file": "bip-0080.mediawiki"
+  },
+  "81": {
+    "title": "Hierarchy for Colored Voting Pool Deterministic Multisig Wallets",
+    "layer": "Informational",
+    "file": "bip-0081.mediawiki"
+  },
+  "83": {
+    "title": "Dynamic Hierarchical Deterministic Key Trees",
+    "layer": "Applications",
+    "file": "bip-0083.mediawiki"
+  },
+  "84": {
+    "title": "Derivation scheme for P2WPKH based accounts",
+    "layer": "Applications",
+    "file": "bip-0084.mediawiki"
+  },
+  "85": {
+    "title": "Deterministic Entropy From BIP32 Keychains",
+    "layer": "Applications",
+    "file": "bip-0085.mediawiki"
+  },
+  "86": {
+    "title": "Key Derivation for Single Key P2TR Outputs",
+    "layer": "Applications",
+    "file": "bip-0086.mediawiki"
+  },
+  "87": {
+    "title": "Hierarchy for Deterministic Multisig Wallets",
+    "layer": "Applications",
+    "file": "bip-0087.mediawiki"
+  },
+  "88": {
+    "title": "Hierarchical Deterministic Path Templates",
+    "layer": "Applications",
+    "file": "bip-0088.mediawiki"
+  },
+  "89": {
+    "title": "Chain Code Delegation",
+    "layer": "Applications",
+    "file": "bip-0089.mediawiki"
+  },
+  "90": {
+    "title": "Buried Deployments",
+    "layer": "Informational",
+    "file": "bip-0090.mediawiki"
+  },
+  "91": {
+    "title": "Reduced threshold Segwit MASF",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0091.mediawiki"
+  },
+  "93": {
+    "title": "codex32: Checksummed SSSS-aware BIP32 seeds",
+    "layer": "Applications",
+    "file": "bip-0093.mediawiki"
+  },
+  "94": {
+    "title": "Testnet 4",
+    "layer": "Applications",
+    "file": "bip-0094.mediawiki"
+  },
+  "95": {
+    "title": "Testnet 5",
+    "layer": "Applications",
+    "file": "bip-0095.md"
+  },
+  "98": {
+    "title": "Fast Merkle Trees",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0098.mediawiki"
+  },
+  "99": {
+    "title": "Motivation and deployment of consensus rule changes ([soft/hard]forks)",
+    "layer": "Informational",
+    "file": "bip-0099.mediawiki"
+  },
+  "100": {
+    "title": "Dynamic maximum block size by miner vote",
+    "layer": "Consensus (hard fork)",
+    "file": "bip-0100.mediawiki"
+  },
+  "101": {
+    "title": "Increase maximum block size",
+    "layer": "Consensus (hard fork)",
+    "file": "bip-0101.mediawiki"
+  },
+  "102": {
+    "title": "Block size increase to 2MB",
+    "layer": "Consensus (hard fork)",
+    "file": "bip-0102.mediawiki"
+  },
+  "103": {
+    "title": "Block size following technological growth",
+    "layer": "Consensus (hard fork)",
+    "file": "bip-0103.mediawiki"
+  },
+  "104": {
+    "title": "'Block75' - Max block size like difficulty",
+    "layer": "Consensus (hard fork)",
+    "file": "bip-0104.mediawiki"
+  },
+  "105": {
+    "title": "Consensus based block size retargeting algorithm",
+    "layer": "Consensus (hard fork)",
+    "file": "bip-0105.mediawiki"
+  },
+  "106": {
+    "title": "Dynamically Controlled Bitcoin Block Size Max Cap",
+    "layer": "Consensus (hard fork)",
+    "file": "bip-0106.mediawiki"
+  },
+  "107": {
+    "title": "Dynamic limit on the block size",
+    "layer": "Consensus (hard fork)",
+    "file": "bip-0107.mediawiki"
+  },
+  "109": {
+    "title": "Two million byte size limit with sigop and sighash limits",
+    "layer": "Consensus (hard fork)",
+    "file": "bip-0109.mediawiki"
+  },
+  "110": {
+    "title": "Reduced Data Temporary Softfork",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0110.mediawiki"
+  },
+  "111": {
+    "title": "NODE_BLOOM service bit",
+    "layer": "Peer Services",
+    "file": "bip-0111.mediawiki"
+  },
+  "112": {
+    "title": "CHECKSEQUENCEVERIFY",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0112.mediawiki"
+  },
+  "113": {
+    "title": "Median time-past as endpoint for lock-time calculations",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0113.mediawiki"
+  },
+  "114": {
+    "title": "Merkelized Abstract Syntax Tree",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0114.mediawiki"
+  },
+  "115": {
+    "title": "Generic anti-replay protection using Script",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0115.mediawiki"
+  },
+  "116": {
+    "title": "MERKLEBRANCHVERIFY",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0116.mediawiki"
+  },
+  "117": {
+    "title": "Tail Call Execution Semantics",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0117.mediawiki"
+  },
+  "118": {
+    "title": "SIGHASH_ANYPREVOUT for Taproot Scripts",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0118.mediawiki"
+  },
+  "119": {
+    "title": "CHECKTEMPLATEVERIFY",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0119.mediawiki"
+  },
+  "120": {
+    "title": "Proof of Payment",
+    "layer": "Applications",
+    "file": "bip-0120.mediawiki"
+  },
+  "121": {
+    "title": "Proof of Payment URI scheme",
+    "layer": "Applications",
+    "file": "bip-0121.mediawiki"
+  },
+  "122": {
+    "title": "URI scheme for Blockchain references / exploration",
+    "layer": "Applications",
+    "file": "bip-0122.mediawiki"
+  },
+  "123": {
+    "title": "BIP Classification",
+    "layer": "Process",
+    "file": "bip-0123.mediawiki"
+  },
+  "124": {
+    "title": "Hierarchical Deterministic Script Templates",
+    "layer": "Applications",
+    "file": "bip-0124.mediawiki"
+  },
+  "125": {
+    "title": "Opt-in Full Replace-by-Fee Signaling",
+    "layer": "Applications",
+    "file": "bip-0125.mediawiki"
+  },
+  "126": {
+    "title": "Best Practices for Heterogeneous Input Script Transactions",
+    "layer": "Informational",
+    "file": "bip-0126.mediawiki"
+  },
+  "127": {
+    "title": "Simple Proof-of-Reserves Transactions",
+    "layer": "Applications",
+    "file": "bip-0127.mediawiki"
+  },
+  "128": {
+    "title": "Timelock-Recovery Storage Format",
+    "layer": "Applications",
+    "file": "bip-0128.mediawiki"
+  },
+  "129": {
+    "title": "Bitcoin Secure Multisig Setup (BSMS)",
+    "layer": "Applications",
+    "file": "bip-0129.mediawiki"
+  },
+  "130": {
+    "title": "sendheaders message",
+    "layer": "Peer Services",
+    "file": "bip-0130.mediawiki"
+  },
+  "131": {
+    "title": "\"Coalescing Transaction\" Specification (wildcard inputs)",
+    "layer": "Consensus (hard fork)",
+    "file": "bip-0131.mediawiki"
+  },
+  "132": {
+    "title": "Committee-based BIP Acceptance Process",
+    "layer": "Process",
+    "file": "bip-0132.mediawiki"
+  },
+  "133": {
+    "title": "feefilter message",
+    "layer": "Peer Services",
+    "file": "bip-0133.mediawiki"
+  },
+  "134": {
+    "title": "Flexible Transactions",
+    "layer": "Consensus (hard fork)",
+    "file": "bip-0134.mediawiki"
+  },
+  "135": {
+    "title": "Generalized version bits voting",
+    "layer": "Informational",
+    "file": "bip-0135.mediawiki"
+  },
+  "136": {
+    "title": "Bech32 Encoded Tx Position References",
+    "layer": "Applications",
+    "file": "bip-0136.mediawiki"
+  },
+  "137": {
+    "title": "Signatures of Messages using Private Keys",
+    "layer": "Applications",
+    "file": "bip-0137.mediawiki"
+  },
+  "138": {
+    "title": "Compact Encryption Scheme for Non-seed Wallet Data",
+    "layer": "Applications",
+    "file": "bip-0138.md"
+  },
+  "139": {
+    "title": "Wallet Metadata Export Format",
+    "layer": "Applications",
+    "file": "bip-0139.md"
+  },
+  "140": {
+    "title": "Normalized TXID",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0140.mediawiki"
+  },
+  "141": {
+    "title": "Segregated Witness (Consensus layer)",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0141.mediawiki"
+  },
+  "142": {
+    "title": "Address Format for Segregated Witness",
+    "layer": "Applications",
+    "file": "bip-0142.mediawiki"
+  },
+  "143": {
+    "title": "Transaction Signature Verification for Version 0 Witness Program",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0143.mediawiki"
+  },
+  "144": {
+    "title": "Segregated Witness (Peer Services)",
+    "layer": "Peer Services",
+    "file": "bip-0144.mediawiki"
+  },
+  "145": {
+    "title": "getblocktemplate Updates for Segregated Witness",
+    "layer": "API/RPC",
+    "file": "bip-0145.mediawiki"
+  },
+  "146": {
+    "title": "Dealing with signature encoding malleability",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0146.mediawiki"
+  },
+  "147": {
+    "title": "Dealing with dummy stack element malleability",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0147.mediawiki"
+  },
+  "148": {
+    "title": "Mandatory activation of segwit deployment",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0148.mediawiki"
+  },
+  "149": {
+    "title": "Segregated Witness (second deployment)",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0149.mediawiki"
+  },
+  "150": {
+    "title": "Peer Authentication",
+    "layer": "Peer Services",
+    "file": "bip-0150.mediawiki"
+  },
+  "151": {
+    "title": "Peer-to-Peer Communication Encryption",
+    "layer": "Peer Services",
+    "file": "bip-0151.mediawiki"
+  },
+  "152": {
+    "title": "Compact Block Relay",
+    "layer": "Peer Services",
+    "file": "bip-0152.mediawiki"
+  },
+  "154": {
+    "title": "Rate Limiting via peer specified challenges",
+    "layer": "Peer Services",
+    "file": "bip-0154.mediawiki"
+  },
+  "155": {
+    "title": "addrv2 message",
+    "layer": "Peer Services",
+    "file": "bip-0155.mediawiki"
+  },
+  "156": {
+    "title": "Dandelion - Privacy Enhancing Routing",
+    "layer": "Peer Services",
+    "file": "bip-0156.mediawiki"
+  },
+  "157": {
+    "title": "Client Side Block Filtering",
+    "layer": "Peer Services",
+    "file": "bip-0157.mediawiki"
+  },
+  "158": {
+    "title": "Compact Block Filters for Light Clients",
+    "layer": "Peer Services",
+    "file": "bip-0158.mediawiki"
+  },
+  "159": {
+    "title": "NODE_NETWORK_LIMITED service bit",
+    "layer": "Peer Services",
+    "file": "bip-0159.mediawiki"
+  },
+  "171": {
+    "title": "Currency/exchange rate information API",
+    "layer": "Applications",
+    "file": "bip-0171.mediawiki"
+  },
+  "172": {
+    "title": "Define Bitcoin Subunits as Satoshis",
+    "layer": "Applications",
+    "file": "bip-0172.mediawiki"
+  },
+  "173": {
+    "title": "Base32 address format for native v0-16 witness outputs",
+    "layer": "Applications",
+    "file": "bip-0173.mediawiki"
+  },
+  "174": {
+    "title": "Partially Signed Bitcoin Transaction Format",
+    "layer": "Applications",
+    "file": "bip-0174.mediawiki"
+  },
+  "175": {
+    "title": "Pay to Contract Protocol",
+    "layer": "Applications",
+    "file": "bip-0175.mediawiki"
+  },
+  "176": {
+    "title": "Bits Denomination",
+    "layer": "Informational",
+    "file": "bip-0176.mediawiki"
+  },
+  "177": {
+    "title": "Redefine Bitcoin's Base Unit",
+    "layer": "Informational",
+    "file": "bip-0177.mediawiki"
+  },
+  "178": {
+    "title": "Version Extended WIF",
+    "layer": "Applications",
+    "file": "bip-0178.mediawiki"
+  },
+  "179": {
+    "title": "Name for payment recipient identifiers",
+    "layer": "Informational",
+    "file": "bip-0179.mediawiki"
+  },
+  "180": {
+    "title": "Block size/weight fraud proof",
+    "layer": "Peer Services",
+    "file": "bip-0180.mediawiki"
+  },
+  "197": {
+    "title": "Hashed Time-Locked Collateral Contract",
+    "layer": "Applications",
+    "file": "bip-0197.mediawiki"
+  },
+  "199": {
+    "title": "Hashed Time-Locked Contract transactions",
+    "layer": "Applications",
+    "file": "bip-0199.mediawiki"
+  },
+  "300": {
+    "title": "Hashrate Escrows (Consensus layer)",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0300.mediawiki"
+  },
+  "301": {
+    "title": "Blind Merged Mining (Consensus layer)",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0301.mediawiki"
+  },
+  "310": {
+    "title": "Stratum protocol extensions",
+    "layer": "Applications",
+    "file": "bip-0310.mediawiki"
+  },
+  "320": {
+    "title": "nVersion bits for general purpose use",
+    "layer": "Specification",
+    "file": "bip-0320.mediawiki"
+  },
+  "321": {
+    "title": "URI Scheme",
+    "layer": "Applications",
+    "file": "bip-0321.mediawiki"
+  },
+  "322": {
+    "title": "Generic Signed Message Format",
+    "layer": "Applications",
+    "file": "bip-0322.mediawiki"
+  },
+  "323": {
+    "title": "24 nVersion bits for general purpose use",
+    "layer": "Specification",
+    "file": "bip-0323.mediawiki"
+  },
+  "324": {
+    "title": "Version 2 P2P Encrypted Transport Protocol",
+    "layer": "Peer Services",
+    "file": "bip-0324.mediawiki"
+  },
+  "325": {
+    "title": "Signet",
+    "layer": "Applications",
+    "file": "bip-0325.mediawiki"
+  },
+  "326": {
+    "title": "Anti-fee-sniping in taproot transactions",
+    "layer": "Applications",
+    "file": "bip-0326.mediawiki"
+  },
+  "327": {
+    "title": "MuSig2 for BIP340-compatible Multi-Signatures",
+    "layer": "Informational",
+    "file": "bip-0327.mediawiki"
+  },
+  "328": {
+    "title": "Derivation Scheme for MuSig2 Aggregate Keys",
+    "layer": "Applications",
+    "file": "bip-0328.mediawiki"
+  },
+  "329": {
+    "title": "Wallet Labels Export Format",
+    "layer": "Applications",
+    "file": "bip-0329.mediawiki"
+  },
+  "330": {
+    "title": "Transaction announcements reconciliation",
+    "layer": "Peer Services",
+    "file": "bip-0330.mediawiki"
+  },
+  "331": {
+    "title": "Ancestor Package Relay",
+    "layer": "Peer Services",
+    "file": "bip-0331.mediawiki"
+  },
+  "332": {
+    "title": "Stale Tip Relay",
+    "layer": "Peer Services",
+    "file": "bip-0332.md"
+  },
+  "333": {
+    "title": "BIP324 One-Byte Message Type ID Alias Assignment",
+    "layer": "Peer Services",
+    "file": "bip-0333.md"
+  },
+  "337": {
+    "title": "Compressed Transactions",
+    "layer": "API/RPC",
+    "file": "bip-0337.mediawiki"
+  },
+  "338": {
+    "title": "Disable transaction relay message",
+    "layer": "Peer Services",
+    "file": "bip-0338.mediawiki"
+  },
+  "339": {
+    "title": "WTXID-based transaction relay",
+    "layer": "Peer Services",
+    "file": "bip-0339.mediawiki"
+  },
+  "340": {
+    "title": "Schnorr Signatures for secp256k1",
+    "layer": "Specification",
+    "file": "bip-0340.mediawiki"
+  },
+  "341": {
+    "title": "Taproot: SegWit version 1 spending rules",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0341.mediawiki"
+  },
+  "342": {
+    "title": "Validation of Taproot Scripts",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0342.mediawiki"
+  },
+  "343": {
+    "title": "Mandatory activation of taproot deployment",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0343.mediawiki"
+  },
+  "345": {
+    "title": "OP_VAULT",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0345.mediawiki"
+  },
+  "346": {
+    "title": "OP_TXHASH",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0346.md"
+  },
+  "347": {
+    "title": "OP_CAT in Tapscript",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0347.mediawiki"
+  },
+  "348": {
+    "title": "CHECKSIGFROMSTACK",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0348.md"
+  },
+  "349": {
+    "title": "OP_INTERNALKEY",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0349.md"
+  },
+  "350": {
+    "title": "Bech32m format for v1+ witness addresses",
+    "layer": "Applications",
+    "file": "bip-0350.mediawiki"
+  },
+  "351": {
+    "title": "Private Payments",
+    "layer": "Applications",
+    "file": "bip-0351.mediawiki"
+  },
+  "352": {
+    "title": "Silent Payments",
+    "layer": "Applications",
+    "file": "bip-0352.mediawiki"
+  },
+  "353": {
+    "title": "DNS Payment Instructions",
+    "layer": "Applications",
+    "file": "bip-0353.mediawiki"
+  },
+  "360": {
+    "title": "Pay-to-Merkle-Root (P2MR)",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0360.mediawiki"
+  },
+  "361": {
+    "title": "Post Quantum Migration and Legacy Signature Sunset",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0361.mediawiki"
+  },
+  "370": {
+    "title": "PSBT Version 2",
+    "layer": "Applications",
+    "file": "bip-0370.mediawiki"
+  },
+  "371": {
+    "title": "Taproot Fields for PSBT",
+    "layer": "Applications",
+    "file": "bip-0371.mediawiki"
+  },
+  "372": {
+    "title": "Pay-to-contract tweak fields for PSBT",
+    "layer": "Applications",
+    "file": "bip-0372.mediawiki"
+  },
+  "373": {
+    "title": "MuSig2 PSBT Fields",
+    "layer": "Applications",
+    "file": "bip-0373.mediawiki"
+  },
+  "374": {
+    "title": "Discrete Log Equality Proofs",
+    "layer": "Applications",
+    "file": "bip-0374.mediawiki"
+  },
+  "375": {
+    "title": "Sending Silent Payments with PSBTs",
+    "layer": "Applications",
+    "file": "bip-0375.mediawiki"
+  },
+  "376": {
+    "title": "Spending Silent Payment outputs with PSBTs",
+    "layer": "Applications",
+    "file": "bip-0376.mediawiki"
+  },
+  "379": {
+    "title": "Miniscript",
+    "layer": "Applications",
+    "file": "bip-0379.md"
+  },
+  "380": {
+    "title": "Output Script Descriptors General Operation",
+    "layer": "Applications",
+    "file": "bip-0380.mediawiki"
+  },
+  "381": {
+    "title": "Non-Segwit Output Script Descriptors",
+    "layer": "Applications",
+    "file": "bip-0381.mediawiki"
+  },
+  "382": {
+    "title": "Segwit Output Script Descriptors",
+    "layer": "Applications",
+    "file": "bip-0382.mediawiki"
+  },
+  "383": {
+    "title": "Multisig Output Script Descriptors",
+    "layer": "Applications",
+    "file": "bip-0383.mediawiki"
+  },
+  "384": {
+    "title": "combo() Output Script Descriptors",
+    "layer": "Applications",
+    "file": "bip-0384.mediawiki"
+  },
+  "385": {
+    "title": "raw() and addr() Output Script Descriptors",
+    "layer": "Applications",
+    "file": "bip-0385.mediawiki"
+  },
+  "386": {
+    "title": "tr() Output Script Descriptors",
+    "layer": "Applications",
+    "file": "bip-0386.mediawiki"
+  },
+  "387": {
+    "title": "Tapscript Multisig Output Script Descriptors",
+    "layer": "Applications",
+    "file": "bip-0387.mediawiki"
+  },
+  "388": {
+    "title": "Wallet Policies for Descriptor Wallets",
+    "layer": "Applications",
+    "file": "bip-0388.mediawiki"
+  },
+  "389": {
+    "title": "Multipath Descriptor Key Expressions",
+    "layer": "Applications",
+    "file": "bip-0389.mediawiki"
+  },
+  "390": {
+    "title": "musig() Descriptor Key Expression",
+    "layer": "Applications",
+    "file": "bip-0390.mediawiki"
+  },
+  "391": {
+    "title": "Binary Output Descriptors",
+    "layer": "Applications",
+    "file": "bip-0391.mediawiki"
+  },
+  "392": {
+    "title": "Silent Payment Output Script Descriptors",
+    "layer": "Applications",
+    "file": "bip-0392.mediawiki"
+  },
+  "393": {
+    "title": "Output Script Descriptor Annotations",
+    "layer": "Applications",
+    "file": "bip-0393.mediawiki"
+  },
+  "394": {
+    "title": "rawtr() Output Script Descriptors",
+    "layer": "Applications",
+    "file": "bip-0394.mediawiki"
+  },
+  "431": {
+    "title": "Topology Restrictions for Pinning",
+    "layer": "Applications",
+    "file": "bip-0431.mediawiki"
+  },
+  "433": {
+    "title": "Pay to Anchor (P2A)",
+    "layer": "Applications",
+    "file": "bip-0433.mediawiki"
+  },
+  "434": {
+    "title": "Peer Feature Negotiation",
+    "layer": "Peer Services",
+    "file": "bip-0434.md"
+  },
+  "440": {
+    "title": "Varops Budget For Script Runtime Constraint",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0440.mediawiki"
+  },
+  "441": {
+    "title": "Restoration of disabled script (Tapleaf 0xC2)",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0441.mediawiki"
+  },
+  "442": {
+    "title": "OP_PAIRCOMMIT",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0442.md"
+  },
+  "443": {
+    "title": "OP_CHECKCONTRACTVERIFY",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0443.mediawiki"
+  },
+  "446": {
+    "title": "OP_TEMPLATEHASH",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0446.md"
+  },
+  "448": {
+    "title": "Taproot-native (Re)bindable Transactions",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0448.md"
+  },
+  "449": {
+    "title": "OP_TWEAKADD - x-only key tweak addition",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0449.md"
+  },
+  "450": {
+    "title": "Formosa—Seed encoding by themed mnemonic stories",
+    "layer": "Applications",
+    "file": "bip-0450.mediawiki"
+  },
+  "451": {
+    "title": "Dust UTXO Disposal Protocol",
+    "layer": "Applications",
+    "file": "bip-0451.md"
+  },
+  "458": {
+    "title": "Half-Aggregation of BIP 340 Signatures",
+    "layer": "Applications",
+    "file": "bip-0458.mediawiki"
+  },
+  "459": {
+    "title": "DahLIAS fully aggregated signatures for secp256k1",
+    "layer": "Applications",
+    "file": "bip-0459.mediawiki"
+  },
+  "460": {
+    "title": "CISA for Taproot Key Path Spends in SegWit v2",
+    "layer": "Consensus (soft fork)",
+    "file": "bip-0460.mediawiki"
+  },
+  "461": {
+    "title": "Deterministic ECDSA Signatures",
+    "layer": "Applications",
+    "file": "bip-0461.md"
+  }
+}

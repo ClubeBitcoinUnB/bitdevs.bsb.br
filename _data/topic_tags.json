@@ -41,6 +41,10 @@
       "<li><a href=\"https://groups.google.com/g/bitcoindev/c/DmFiHeo-xRw/m/YI3cpl5vAQAJ\">Plan to mine testnet5 genesis block (BIP95) with public pool to prevent pre-mining</a>\n <span class=\"Topic-tags\"><a href=\"/topics/testnet\" class=\"Topic-tag\" title=\"Testnet\">#testnet</a> <a href=\"/topics/mining-pools\" class=\"Topic-tag\" title=\"Pools de mineração\">#mining-pools</a></span>\n"
     ],
     [
+      "<li><a href=\"https://github.com/bitcoin/bips/pull/2347\">BIP95 updates for easier pool mining</a></li>",
+      "<li><a href=\"https://github.com/bitcoin/bips/pull/2347\">BIP95 updates for easier pool mining</a> <span class=\"Topic-tags\"><a href=\"/topics/testnet\" class=\"Topic-tag\" title=\"Testnet\">#testnet</a></span></li>"
+    ],
+    [
       "<li><a href=\"https://github.com/bitcoin/bips/pull/2251\">BIP394: rawtr() output script descriptor (no tweak, for describing outputs without internal structure)</a></li>",
       "<li><a href=\"https://github.com/bitcoin/bips/pull/2251\">BIP394: rawtr() output script descriptor (no tweak, for describing outputs without internal structure)</a> <span class=\"Topic-tags\"><a href=\"/topics/descriptors\" class=\"Topic-tag\" title=\"Descritores de script\">#descriptors</a></span></li>"
     ],
@@ -286,7 +290,7 @@
     ],
     [
       "<li><a href=\"https://bitcoinops.org/en/newsletters/2026/09/04/#bip448-and-csfs-ctv-demos-and-applications\">BIP-448, Ark OOR, covenants.diy e o atlas de casos de uso</a>\\</li>",
-      "<li><a href=\"https://bitcoinops.org/en/newsletters/2026/09/04/#bip448-and-csfs-ctv-demos-and-applications\">BIP-448, Ark OOR, covenants.diy e o atlas de casos de uso</a>\\ <span class=\"Topic-tags\"><a href=\"/topics/ark\" class=\"Topic-tag\" title=\"Ark\">#ark</a> <a href=\"/topics/covenants\" class=\"Topic-tag\" title=\"Covenants\">#covenants</a></span></li>"
+      "<li><a href=\"https://bitcoinops.org/en/newsletters/2026/09/04/#bip448-and-csfs-ctv-demos-and-applications\">BIP-448, Ark OOR, covenants.diy e o atlas de casos de uso</a>\\ <span class=\"Topic-tags\"><a href=\"/topics/covenants\" class=\"Topic-tag\" title=\"Covenants\">#covenants</a> <a href=\"/topics/ark\" class=\"Topic-tag\" title=\"Ark\">#ark</a></span></li>"
     ],
     [
       "<li><a href=\"https://x.com/Alex71btc/status/2098988333292564788\">LNDK-Pay: endereços Lightning personalizados, BOLT12 e zaps Nostr</a></li>",
@@ -726,7 +730,7 @@
     ],
     [
       "<li><a href=\"https://x.com/i/status/2056397973454545168\">BIP448 / OP_TEMPLATEHASH ativando no Mutinynet (covenants)</a></li>",
-      "<li><a href=\"https://x.com/i/status/2056397973454545168\">BIP448 / OP_TEMPLATEHASH ativando no Mutinynet (covenants)</a> <span class=\"Topic-tags\"><a href=\"/topics/testnet\" class=\"Topic-tag\" title=\"Testnet\">#testnet</a> <a href=\"/topics/covenants\" class=\"Topic-tag\" title=\"Covenants\">#covenants</a></span></li>"
+      "<li><a href=\"https://x.com/i/status/2056397973454545168\">BIP448 / OP_TEMPLATEHASH ativando no Mutinynet (covenants)</a> <span class=\"Topic-tags\"><a href=\"/topics/covenants\" class=\"Topic-tag\" title=\"Covenants\">#covenants</a> <a href=\"/topics/testnet\" class=\"Topic-tag\" title=\"Testnet\">#testnet</a></span></li>"
     ],
     [
       "<li><a href=\"https://x.com/i/status/2047639261453680838\">BREAKING: New Bitcoin Fork (eCash, Drivechains, BIP300/301)</a></li>",
@@ -916,7 +920,7 @@
     ],
     [
       "<li><a href=\"https://x.com/i/status/2042025703542288512\">BIP32 post-quantum / zk-STARK escape hatch: prova caiu de 1.8 MB para 222 KB (trade-off tempo vs tamanho)</a></li>",
-      "<li><a href=\"https://x.com/i/status/2042025703542288512\">BIP32 post-quantum / zk-STARK escape hatch: prova caiu de 1.8 MB para 222 KB (trade-off tempo vs tamanho)</a> <span class=\"Topic-tags\"><a href=\"/topics/quantum\" class=\"Topic-tag\" title=\"Resistência quântica\">#quantum</a> <a href=\"/topics/zero-knowledge\" class=\"Topic-tag\" title=\"Provas de conhecimento zero\">#zero-knowledge</a></span></li>"
+      "<li><a href=\"https://x.com/i/status/2042025703542288512\">BIP32 post-quantum / zk-STARK escape hatch: prova caiu de 1.8 MB para 222 KB (trade-off tempo vs tamanho)</a> <span class=\"Topic-tags\"><a href=\"/topics/seeds\" class=\"Topic-tag\" title=\"Seeds, frases mnemônicas e carteiras HD\">#seeds</a> <a href=\"/topics/quantum\" class=\"Topic-tag\" title=\"Resistência quântica\">#quantum</a> <a href=\"/topics/zero-knowledge\" class=\"Topic-tag\" title=\"Provas de conhecimento zero\">#zero-knowledge</a></span></li>"
     ],
     [
       "<li><a href=\"https://x.com/i/status/2042287457530478720\">Quantum-safe Bitcoin transactions without softforks</a></li>",
@@ -924,7 +928,7 @@
     ],
     [
       "<li><a href=\"https://x.com/i/status/2042346519261548941\">Quantum proofing Bitcoin / “confiscation” problem: recuperar coins vulneráveis provando criação da wallet via seed phrase, sem assinatura clássica</a></li>",
-      "<li><a href=\"https://x.com/i/status/2042346519261548941\">Quantum proofing Bitcoin / “confiscation” problem: recuperar coins vulneráveis provando criação da wallet via seed phrase, sem assinatura clássica</a> <span class=\"Topic-tags\"><a href=\"/topics/quantum\" class=\"Topic-tag\" title=\"Resistência quântica\">#quantum</a> <a href=\"/topics/seeds\" class=\"Topic-tag\" title=\"Seeds e frases mnemônicas\">#seeds</a></span></li>"
+      "<li><a href=\"https://x.com/i/status/2042346519261548941\">Quantum proofing Bitcoin / “confiscation” problem: recuperar coins vulneráveis provando criação da wallet via seed phrase, sem assinatura clássica</a> <span class=\"Topic-tags\"><a href=\"/topics/quantum\" class=\"Topic-tag\" title=\"Resistência quântica\">#quantum</a> <a href=\"/topics/seeds\" class=\"Topic-tag\" title=\"Seeds, frases mnemônicas e carteiras HD\">#seeds</a></span></li>"
     ],
     [
       "<li><a href=\"https://x.com/i/status/2042312922458677436\">Privacidade / Signal no iPhone: thread sobre mensagens deletadas recuperáveis via notification storage no iOS</a></li>",
@@ -981,12 +985,16 @@
       "<li><a href=\"https://github.com/bitcoin/bips/commit/9fb88a11b75bc83e1953b4b5c50cbb04085524cc\">BIP-347: OP_CAT in Tapscript Update</a> <span class=\"Topic-tags\"><a href=\"/topics/op-cat\" class=\"Topic-tag\" title=\"OP_CAT\">#op-cat</a> <a href=\"/topics/taproot\" class=\"Topic-tag\" title=\"Taproot\">#taproot</a></span></li>"
     ],
     [
+      "<li><a href=\"https://github.com/bitcoin/bips/commit/f61d4b8ba381829644c197e000db0834f15af643\">BIP-442: OP_PAIRCOMMIT Proposal</a></li>",
+      "<li><a href=\"https://github.com/bitcoin/bips/commit/f61d4b8ba381829644c197e000db0834f15af643\">BIP-442: OP_PAIRCOMMIT Proposal</a> <span class=\"Topic-tags\"><a href=\"/topics/covenants\" class=\"Topic-tag\" title=\"Covenants\">#covenants</a></span></li>"
+    ],
+    [
       "<li><a href=\"https://github.com/bitcoin/bips/commit/249bdef156bc43073b0f184f4ad48a3a387a4c11\">BIP-352: Update for Silent Payments Reference Implementation</a>\n",
       "<li><a href=\"https://github.com/bitcoin/bips/commit/249bdef156bc43073b0f184f4ad48a3a387a4c11\">BIP-352: Update for Silent Payments Reference Implementation</a>\n <span class=\"Topic-tags\"><a href=\"/topics/silent-payments\" class=\"Topic-tag\" title=\"Silent Payments (BIP352)\">#silent-payments</a></span>\n"
     ],
     [
       "<li><a href=\"https://github.com/bitcoin/bips/commit/41f99576308d192526093a39718fff842692d13c\">BIP-380/390/392: Silent Payment Output Script Descriptors</a></li>",
-      "<li><a href=\"https://github.com/bitcoin/bips/commit/41f99576308d192526093a39718fff842692d13c\">BIP-380/390/392: Silent Payment Output Script Descriptors</a> <span class=\"Topic-tags\"><a href=\"/topics/silent-payments\" class=\"Topic-tag\" title=\"Silent Payments (BIP352)\">#silent-payments</a> <a href=\"/topics/descriptors\" class=\"Topic-tag\" title=\"Descritores de script\">#descriptors</a></span></li>"
+      "<li><a href=\"https://github.com/bitcoin/bips/commit/41f99576308d192526093a39718fff842692d13c\">BIP-380/390/392: Silent Payment Output Script Descriptors</a> <span class=\"Topic-tags\"><a href=\"/topics/descriptors\" class=\"Topic-tag\" title=\"Descritores de script\">#descriptors</a> <a href=\"/topics/silent-payments\" class=\"Topic-tag\" title=\"Silent Payments (BIP352)\">#silent-payments</a></span></li>"
     ],
     [
       "<li><a href=\"https://github.com/8144225309/SuperScalar\">SuperScalar (channel factories / Decker-Wattenhofer timeout tree) —</a></li>",
@@ -1172,7 +1180,7 @@
     ],
     [
       "<li><a href=\"https://x.com/roasbeef/status/1998549686463152229\">ML-DSA based BIP-32 for lattices in post-quantum Bitcoin</a></li>",
-      "<li><a href=\"https://x.com/roasbeef/status/1998549686463152229\">ML-DSA based BIP-32 for lattices in post-quantum Bitcoin</a> <span class=\"Topic-tags\"><a href=\"/topics/quantum\" class=\"Topic-tag\" title=\"Resistência quântica\">#quantum</a></span></li>"
+      "<li><a href=\"https://x.com/roasbeef/status/1998549686463152229\">ML-DSA based BIP-32 for lattices in post-quantum Bitcoin</a> <span class=\"Topic-tags\"><a href=\"/topics/seeds\" class=\"Topic-tag\" title=\"Seeds, frases mnemônicas e carteiras HD\">#seeds</a> <a href=\"/topics/quantum\" class=\"Topic-tag\" title=\"Resistência quântica\">#quantum</a></span></li>"
     ]
   ],
   "_posts/2025-11-27-socratic-seminar-023.md": [
@@ -1288,7 +1296,7 @@
     ],
     [
       "<li><a href=\"https://groups.google.com/g/bitcoindev/c/2oeo-VB2QtY\">BIP: draft for using emojis as seed BIP39 😆</a></li>",
-      "<li><a href=\"https://groups.google.com/g/bitcoindev/c/2oeo-VB2QtY\">BIP: draft for using emojis as seed BIP39 😆</a> <span class=\"Topic-tags\"><a href=\"/topics/seeds\" class=\"Topic-tag\" title=\"Seeds e frases mnemônicas\">#seeds</a></span></li>"
+      "<li><a href=\"https://groups.google.com/g/bitcoindev/c/2oeo-VB2QtY\">BIP: draft for using emojis as seed BIP39 😆</a> <span class=\"Topic-tags\"><a href=\"/topics/seeds\" class=\"Topic-tag\" title=\"Seeds, frases mnemônicas e carteiras HD\">#seeds</a></span></li>"
     ],
     [
       "<li><a href=\"https://bitcoincore.org/en/releases/30.0/\">Bitcoin Core 30</a>\n",

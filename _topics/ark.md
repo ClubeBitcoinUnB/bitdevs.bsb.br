@@ -1,6 +1,6 @@
 ---
 title: "Ark"
-categories: ["Layer 2"]
+categories: ["Lightning e L2"]
 aliases: ["Ark", "Bark", "hArk", "VTXO", "Arkade"]
 see_also: ["statechains", "covenants", "lsp"]
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Gossip da Lightning"
-categories: ["Lightning Network"]
+categories: ["Lightning e L2"]
 aliases: ["gossip", "channel announcement"]
 see_also: ["pathfinding"]
 ---

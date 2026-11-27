@@ -1,6 +1,6 @@
 ---
 title: "Phoenix"
-categories: ["Carteiras", "Lightning Network"]
+categories: ["Carteiras", "Lightning e L2"]
 aliases: ["Phoenix", "phoenixd"]
 see_also: ["eclair", "lsp", "splicing"]
 ---

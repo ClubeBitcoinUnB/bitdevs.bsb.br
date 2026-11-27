@@ -1,6 +1,6 @@
 ---
 title: "Ecash"
-categories: ["Layer 2", "Privacidade"]
+categories: ["Lightning e L2", "Privacidade"]
 aliases: ["Chaumian", "mint"]
 case_sensitive_aliases: ["ecash", "Ecash"] # não "eCash", o fork
 see_also: ["cashu", "fedimint"]

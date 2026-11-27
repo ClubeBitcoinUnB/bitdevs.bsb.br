@@ -1,6 +1,6 @@
 ---
 title: "OP_CHECKSIGFROMSTACK (CSFS)"
-categories: ["Script e covenants"]
+categories: ["Script e covenants", "Consenso e soft forks"]
 aliases: ["OP_CHECKSIGFROMSTACK", "CHECKSIGFROMSTACK", "CSFS", "BIP 348"]
 see_also: ["op-checktemplateverify", "covenants", "ln-symmetry"]
 ---

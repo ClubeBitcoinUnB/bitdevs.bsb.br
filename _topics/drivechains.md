@@ -1,6 +1,6 @@
 ---
 title: "Drivechains"
-categories: ["Layer 2", "Consenso e soft forks"]
+categories: ["Lightning e L2", "Consenso e soft forks"]
 aliases: ["drivechain", "BIP 300", "BIP 301"]
 see_also: ["liquid", "soft-forks"]
 ---

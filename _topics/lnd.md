@@ -1,6 +1,6 @@
 ---
 title: "LND"
-categories: ["Implementações", "Lightning Network"]
+categories: ["Implementações", "Lightning e L2"]
 aliases: ["LND"]
 see_also: ["core-lightning", "ldk", "eclair"]
 ---

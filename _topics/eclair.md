@@ -1,6 +1,6 @@
 ---
 title: "Eclair"
-categories: ["Implementações", "Lightning Network"]
+categories: ["Implementações", "Lightning e L2"]
 aliases: ["Eclair"]
 see_also: ["lnd", "core-lightning", "ldk"]
 ---

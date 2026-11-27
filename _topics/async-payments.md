@@ -1,6 +1,6 @@
 ---
 title: "Pagamentos assíncronos"
-categories: ["Lightning Network"]
+categories: ["Lightning e L2"]
 aliases: ["async payment", "asynchronous payment", "receiving while offline"]
 see_also: ["lsp", "onion-messages"]
 ---

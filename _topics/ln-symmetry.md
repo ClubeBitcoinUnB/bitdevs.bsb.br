@@ -1,6 +1,6 @@
 ---
 title: "LN-Symmetry (eltoo)"
-categories: ["Lightning Network"]
+categories: ["Lightning e L2"]
 aliases: ["LN-Symmetry", "eltoo"]
 see_also: ["op-checksigfromstack", "channel-factories"]
 ---

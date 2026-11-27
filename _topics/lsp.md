@@ -1,6 +1,6 @@
 ---
 title: "LSPs"
-categories: ["Lightning Network"]
+categories: ["Lightning e L2"]
 aliases: ["LSP", "Lightning Service Provider"]
 see_also: ["async-payments", "submarine-swaps"]
 ---

@@ -37,6 +37,9 @@
         "covenants",
         "drivechains",
         "great-script-restoration",
+        "op-cat",
+        "op-checksigfromstack",
+        "op-checktemplateverify",
         "quantum",
         "segwit",
         "soft-forks",
@@ -97,37 +100,26 @@
       ]
     },
     {
-      "name": "Layer 2",
-      "id": "layer-2",
+      "name": "Lightning e L2",
+      "id": "lightning-e-l2",
       "topics": [
         "ark",
-        "bitvm",
-        "cashu",
-        "channel-factories",
-        "drivechains",
-        "ecash",
-        "fedimint",
-        "liquid",
-        "zero-knowledge",
-        "statechains",
-        "taproot-assets",
-        "client-side-validation"
-      ]
-    },
-    {
-      "name": "Lightning Network",
-      "id": "lightning-network",
-      "topics": [
         "bip353",
+        "bitvm",
         "simple-taproot-channels",
+        "cashu",
         "channel-factories",
         "channel-jamming",
         "core-lightning",
+        "drivechains",
         "dual-funding",
+        "ecash",
         "eclair",
+        "fedimint",
         "gossip",
         "ldk",
         "lightning-address",
+        "liquid",
         "ln-symmetry",
         "lnd",
         "lsp",
@@ -136,10 +128,13 @@
         "async-payments",
         "pathfinding",
         "phoenix",
+        "zero-knowledge",
         "splicing",
+        "statechains",
         "submarine-swaps",
         "taproot-assets",
-        "pinning"
+        "pinning",
+        "client-side-validation"
       ]
     },
     {
@@ -1956,6 +1951,14 @@
           "date": "2026-05-21",
           "items": [
             "<a href=\"https://x.com/i/status/2056397973454545168\">BIP448 / OP_TEMPLATEHASH ativando no Mutinynet (covenants)</a>"
+          ]
+        },
+        {
+          "title": "Seminário Socrático 027",
+          "url": "/2026-03-19-socratic-seminar-027",
+          "date": "2026-03-19",
+          "items": [
+            "<a href=\"https://github.com/bitcoin/bips/commit/f61d4b8ba381829644c197e000db0834f15af643\">BIP-442: OP_PAIRCOMMIT Proposal</a>"
           ]
         },
         {
@@ -5273,7 +5276,7 @@
       ]
     },
     "seeds": {
-      "title": "Seeds e frases mnemônicas",
+      "title": "Seeds, frases mnemônicas e carteiras HD",
       "url": "/topics/seeds",
       "discussions": [
         {
@@ -5281,7 +5284,16 @@
           "url": "/2026-04-23-socratic-seminar-028",
           "date": "2026-04-23",
           "items": [
+            "<a href=\"https://x.com/i/status/2042025703542288512\">BIP32 post-quantum / zk-STARK escape hatch: prova caiu de 1.8 MB para 222 KB (trade-off tempo vs tamanho)</a>",
             "<a href=\"https://x.com/i/status/2042346519261548941\">Quantum proofing Bitcoin / “confiscation” problem: recuperar coins vulneráveis provando criação da wallet via seed phrase, sem assinatura clássica</a>"
+          ]
+        },
+        {
+          "title": "Seminário Socrático 024",
+          "url": "/2025-12-18-socratic-seminar-024",
+          "date": "2025-12-18",
+          "items": [
+            "<a href=\"https://x.com/roasbeef/status/1998549686463152229\">ML-DSA based BIP-32 for lattices in post-quantum Bitcoin</a>"
           ]
         },
         {
@@ -5924,7 +5936,8 @@
           "url": "/2026-11-26-socratic-seminar-035",
           "date": "2026-11-26",
           "items": [
-            "<a href=\"https://groups.google.com/g/bitcoindev/c/DmFiHeo-xRw/m/YI3cpl5vAQAJ\">Plan to mine testnet5 genesis block (BIP95) with public pool to prevent pre-mining</a>"
+            "<a href=\"https://groups.google.com/g/bitcoindev/c/DmFiHeo-xRw/m/YI3cpl5vAQAJ\">Plan to mine testnet5 genesis block (BIP95) with public pool to prevent pre-mining</a>",
+            "<a href=\"https://github.com/bitcoin/bips/pull/2347\">BIP95 updates for easier pool mining</a>"
           ]
         },
         {
@@ -6702,6 +6715,978 @@
           "date": "2024-01-18",
           "items": [
             "<a href=\"https://github.com/neocarmack/STARK/blob/main/STARK%20proof%20for%20BitVM%20circuit%20execution.pdf\">Stark proof for BitVM Execution</a>"
+          ]
+        }
+      ]
+    }
+  },
+  "bip_layers": [
+    {
+      "name": "Consenso (soft fork)",
+      "id": "bips-consenso-soft-fork",
+      "bips": [
+        "30",
+        "34",
+        "54",
+        "62",
+        "68",
+        "110",
+        "141",
+        "300",
+        "341",
+        "347",
+        "360",
+        "361",
+        "440",
+        "441",
+        "442",
+        "448",
+        "460"
+      ]
+    },
+    {
+      "name": "Rede P2P",
+      "id": "bips-rede-p2p",
+      "bips": [
+        "152",
+        "324",
+        "333"
+      ]
+    },
+    {
+      "name": "Aplicações",
+      "id": "bips-aplicações",
+      "bips": [
+        "32",
+        "39",
+        "47",
+        "95",
+        "321",
+        "322",
+        "352",
+        "353",
+        "375",
+        "376",
+        "380",
+        "393",
+        "394",
+        "458",
+        "459"
+      ]
+    },
+    {
+      "name": "API/RPC",
+      "id": "bips-api-rpc",
+      "bips": [
+        "337"
+      ]
+    },
+    {
+      "name": "Processo",
+      "id": "bips-processo",
+      "bips": [
+        "3"
+      ]
+    }
+  ],
+  "bips": {
+    "3": {
+      "title": "BIP3: Updated BIP Process",
+      "url": "/bips/3",
+      "layer": "Processo",
+      "layer_id": "bips-processo",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0003.md",
+      "topics": [
+        "bip-process"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 025",
+          "url": "/2026-01-22-socratic-seminar-025",
+          "date": "2026-01-22",
+          "items": [
+            "<a href=\"https://x.com/jimmysong/status/2013270641768583177\">BIP3 Process Improvements Discussion</a>"
+          ]
+        },
+        {
+          "title": "Seminário Socrático 014",
+          "url": "/2025-02-27-socratic-seminar-014",
+          "date": "2025-02-27",
+          "items": [
+            "<a href=\"https://bitcoinops.org/en/newsletters/2025/02/14/#updated-proposal-for-updated-bip-process\">Updated BIP Process Proposal (BIP3)</a>"
+          ]
+        }
+      ]
+    },
+    "30": {
+      "title": "BIP30: Duplicate transactions",
+      "url": "/bips/30",
+      "layer": "Consenso (soft fork)",
+      "layer_id": "bips-consenso-soft-fork",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0030.mediawiki",
+      "topics": [
+        "consensus-cleanup"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 028",
+          "url": "/2026-04-23-socratic-seminar-028",
+          "date": "2026-04-23",
+          "items": [
+            "<a href=\"https://x.com/i/status/2042615480888742066\">Duplicate transaction bug explained: BIP 30 → BIP 34 → BIP 54</a>"
+          ]
+        }
+      ]
+    },
+    "32": {
+      "title": "BIP32: Hierarchical Deterministic Wallets",
+      "url": "/bips/32",
+      "layer": "Aplicações",
+      "layer_id": "bips-aplicações",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki",
+      "topics": [
+        "seeds"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 028",
+          "url": "/2026-04-23-socratic-seminar-028",
+          "date": "2026-04-23",
+          "items": [
+            "<a href=\"https://x.com/i/status/2042025703542288512\">BIP32 post-quantum / zk-STARK escape hatch: prova caiu de 1.8 MB para 222 KB (trade-off tempo vs tamanho)</a>"
+          ]
+        },
+        {
+          "title": "Seminário Socrático 024",
+          "url": "/2025-12-18-socratic-seminar-024",
+          "date": "2025-12-18",
+          "items": [
+            "<a href=\"https://x.com/roasbeef/status/1998549686463152229\">ML-DSA based BIP-32 for lattices in post-quantum Bitcoin</a>"
+          ]
+        },
+        {
+          "title": "Seminário Socrático 002",
+          "url": "/2024-02-22-socratic-seminar-002",
+          "date": "2024-02-22",
+          "items": [
+            "<a href=\"https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki/\">BIP0032</a>"
+          ]
+        }
+      ]
+    },
+    "34": {
+      "title": "BIP34: Block v2, Height in Coinbase",
+      "url": "/bips/34",
+      "layer": "Consenso (soft fork)",
+      "layer_id": "bips-consenso-soft-fork",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0034.mediawiki",
+      "topics": [
+        "consensus-cleanup"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 028",
+          "url": "/2026-04-23-socratic-seminar-028",
+          "date": "2026-04-23",
+          "items": [
+            "<a href=\"https://x.com/i/status/2042615480888742066\">Duplicate transaction bug explained: BIP 30 → BIP 34 → BIP 54</a>"
+          ]
+        }
+      ]
+    },
+    "39": {
+      "title": "BIP39: Mnemonic code for generating deterministic keys",
+      "url": "/bips/39",
+      "layer": "Aplicações",
+      "layer_id": "bips-aplicações",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki",
+      "topics": [
+        "seeds"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 022",
+          "url": "/2025-10-23-socratic-seminar-022",
+          "date": "2025-10-23",
+          "items": [
+            "<a href=\"https://groups.google.com/g/bitcoindev/c/2oeo-VB2QtY\">BIP: draft for using emojis as seed BIP39 😆</a>"
+          ]
+        }
+      ]
+    },
+    "47": {
+      "title": "BIP47: Reusable Payment Codes for Hierarchical Deterministic Wallets",
+      "url": "/bips/47",
+      "layer": "Aplicações",
+      "layer_id": "bips-aplicações",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0047.mediawiki",
+      "topics": [],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 028",
+          "url": "/2026-04-23-socratic-seminar-028",
+          "date": "2026-04-23",
+          "items": [
+            "<a href=\"https://x.com/i/status/2040907206837825797\">BIP47 payment codes via Ordinals: diretório descentralizado e resistente à censura para payment codes</a>"
+          ]
+        }
+      ]
+    },
+    "54": {
+      "title": "BIP54: Consensus Cleanup",
+      "url": "/bips/54",
+      "layer": "Consenso (soft fork)",
+      "layer_id": "bips-consenso-soft-fork",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0054.md",
+      "topics": [
+        "consensus-cleanup"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 035",
+          "url": "/2026-11-26-socratic-seminar-035",
+          "date": "2026-11-26",
+          "items": [
+            "<a href=\"https://groups.google.com/g/bitcoindev/c/TBBakeBK8_E\">Continued discussion of BIP54 Consensus Cleanup soft fork (time-warp, 64-byte tx, sigops)</a>"
+          ]
+        },
+        {
+          "title": "Seminário Socrático 034",
+          "url": "/2026-10-22-socratic-seminar-034",
+          "date": "2026-10-22",
+          "items": [
+            "<a href=\"https://delvingbitcoin.org/t/bounds-on-chain-length-with-bip-54-timewarp-fixes/2899\">BIP54: limites de crescimento da cadeia com as duas correções de timewarp, com prova em Lean</a>"
+          ]
+        },
+        {
+          "title": "Seminário Socrático 033",
+          "url": "/2026-09-17-socratic-seminar-033",
+          "date": "2026-09-17",
+          "items": [
+            "<a href=\"https://github.com/bitcoin/bitcoin/pull/35949\">BIP-54 Consensus Cleanup: enforcement pelos mineradores da regra de Murch-Zawy (PR #35949)</a>",
+            "<a href=\"https://bips.dev/54/\">Especificação completa do BIP-54: timewarp, Murch-Zawy, fraqueza da árvore de Merkle e coinbases duplicadas</a>"
+          ]
+        },
+        {
+          "title": "Seminário Socrático 030",
+          "url": "/2026-06-18-socratic-seminar-030",
+          "date": "2026-06-18",
+          "items": [
+            "<a href=\"https://groups.google.com/g/bitcoindev/c/iCuq6bFKt5Y/m/MCATyQ4zAAAJ\">BIP54 Discussion: 64-Byte Transactions and Legitimate Uses</a>"
+          ]
+        },
+        {
+          "title": "Seminário Socrático 028",
+          "url": "/2026-04-23-socratic-seminar-028",
+          "date": "2026-04-23",
+          "items": [
+            "<a href=\"https://x.com/i/status/2042615480888742066\">Duplicate transaction bug explained: BIP 30 → BIP 34 → BIP 54</a>"
+          ]
+        }
+      ]
+    },
+    "62": {
+      "title": "BIP62: Dealing with malleability",
+      "url": "/bips/62",
+      "layer": "Consenso (soft fork)",
+      "layer_id": "bips-consenso-soft-fork",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0062.mediawiki",
+      "topics": [
+        "segwit"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 009",
+          "url": "/2024-09-19-socratic-seminar-009",
+          "date": "2024-09-19",
+          "items": [
+            "<a href=\"https://bitcoin.stackexchange.com/a/124074\">Did Segwit (BIP141) eliminate all txid malleability issues listed in BIP62?</a>"
+          ]
+        }
+      ]
+    },
+    "68": {
+      "title": "BIP68: Relative lock-time using consensus-enforced sequence numbers",
+      "url": "/bips/68",
+      "layer": "Consenso (soft fork)",
+      "layer_id": "bips-consenso-soft-fork",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0068.mediawiki",
+      "topics": [],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 016",
+          "url": "/2025-04-30-socratic-seminar-016",
+          "date": "2025-04-30",
+          "items": [
+            "<a href=\"https://x.com/Bitcoin_Devs/status/1903150655071719663\">BIP-68 (Sequence number) Explained</a>"
+          ]
+        }
+      ]
+    },
+    "95": {
+      "title": "BIP95: Testnet 5",
+      "url": "/bips/95",
+      "layer": "Aplicações",
+      "layer_id": "bips-aplicações",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0095.md",
+      "topics": [
+        "testnet"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 035",
+          "url": "/2026-11-26-socratic-seminar-035",
+          "date": "2026-11-26",
+          "items": [
+            "<a href=\"https://groups.google.com/g/bitcoindev/c/DmFiHeo-xRw/m/YI3cpl5vAQAJ\">Plan to mine testnet5 genesis block (BIP95) with public pool to prevent pre-mining</a>",
+            "<a href=\"https://github.com/bitcoin/bips/pull/2347\">BIP95 updates for easier pool mining</a>"
+          ]
+        },
+        {
+          "title": "Seminário Socrático 031",
+          "url": "/2026-07-16-socratic-seminar-031",
+          "date": "2026-07-16",
+          "items": [
+            "<a href=\"https://github.com/bitcoin/bips/pull/2196\">BIP95: Testnet5, nova rede de testes para substituir a testnet4</a>"
+          ]
+        }
+      ]
+    },
+    "110": {
+      "title": "BIP110: Reduced Data Temporary Softfork",
+      "url": "/bips/110",
+      "layer": "Consenso (soft fork)",
+      "layer_id": "bips-consenso-soft-fork",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0110.mediawiki",
+      "topics": [
+        "bip110"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 034",
+          "url": "/2026-10-22-socratic-seminar-034",
+          "date": "2026-10-22",
+          "items": [
+            "<a href=\"https://github.com/bitcoin/bips/blob/master/bip-0110.mediawiki\">BIP110, com status Closed: proposta de restrições temporárias de consenso para dados e scripts</a>"
+          ]
+        },
+        {
+          "title": "Seminário Socrático 032",
+          "url": "/2026-08-20-socratic-seminar-032",
+          "date": "2026-08-20",
+          "items": [
+            "<a href=\"https://github.com/bitcoin/bips/pull/2245\">BIP-110: status Closed após tentativa de ativação sem suporte</a>"
+          ]
+        },
+        {
+          "title": "Seminário Socrático 031",
+          "url": "/2026-07-16-socratic-seminar-031",
+          "date": "2026-07-16",
+          "items": [
+            "<a href=\"https://github.com/bitcoin/bips/pull/2201\">BIP-110 chega ao status Complete</a>",
+            "<a href=\"https://x.com/i/status/2074928076094370077\">OCEAN força mineradores a sinalizar BIP 110</a>"
+          ]
+        },
+        {
+          "title": "Seminário Socrático 029",
+          "url": "/2026-05-21-socratic-seminar-029",
+          "date": "2026-05-21",
+          "items": [
+            "<a href=\"https://x.com/lopp/status/2054174751892123709\">Bitcoin Knots agora habilita BIP-110 por padrão e pode forkar nós em agosto</a>",
+            "<a href=\"https://bip110monitor.com/\">Monitor de sinalização da BIP-110</a>"
+          ]
+        }
+      ]
+    },
+    "141": {
+      "title": "BIP141: Segregated Witness (Consensus layer)",
+      "url": "/bips/141",
+      "layer": "Consenso (soft fork)",
+      "layer_id": "bips-consenso-soft-fork",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki",
+      "topics": [
+        "segwit"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 009",
+          "url": "/2024-09-19-socratic-seminar-009",
+          "date": "2024-09-19",
+          "items": [
+            "<a href=\"https://bitcoin.stackexchange.com/a/124074\">Did Segwit (BIP141) eliminate all txid malleability issues listed in BIP62?</a>"
+          ]
+        }
+      ]
+    },
+    "152": {
+      "title": "BIP152: Compact Block Relay",
+      "url": "/bips/152",
+      "layer": "Rede P2P",
+      "layer_id": "bips-rede-p2p",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0152.mediawiki",
+      "topics": [
+        "propagation"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 031",
+          "url": "/2026-07-16-socratic-seminar-031",
+          "date": "2026-07-16",
+          "items": [
+            "<a href=\"https://github.com/bitcoin/bitcoin/pull/35550\">Bitcoin Core #35550: BIP152 passa a exigir valor booleano estrito no sendcmpct</a>"
+          ]
+        }
+      ]
+    },
+    "300": {
+      "title": "BIP300: Hashrate Escrows (Consensus layer)",
+      "url": "/bips/300",
+      "layer": "Consenso (soft fork)",
+      "layer_id": "bips-consenso-soft-fork",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0300.mediawiki",
+      "topics": [
+        "drivechains"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 029",
+          "url": "/2026-05-21-socratic-seminar-029",
+          "date": "2026-05-21",
+          "items": [
+            "<a href=\"https://x.com/i/status/2047639261453680838\">BREAKING: New Bitcoin Fork (eCash, Drivechains, BIP300/301)</a>"
+          ]
+        }
+      ]
+    },
+    "321": {
+      "title": "BIP321: URI Scheme",
+      "url": "/bips/321",
+      "layer": "Aplicações",
+      "layer_id": "bips-aplicações",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0321.mediawiki",
+      "topics": [
+        "payment-uris"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 032",
+          "url": "/2026-08-20-socratic-seminar-032",
+          "date": "2026-08-20",
+          "items": [
+            "<a href=\"https://github.com/getAlby/js-sdk/pull/576\">NWC-321: suporte a pagamentos BIP-321 no SDK JavaScript da Alby</a>"
+          ]
+        }
+      ]
+    },
+    "322": {
+      "title": "BIP322: Generic Signed Message Format",
+      "url": "/bips/322",
+      "layer": "Aplicações",
+      "layer_id": "bips-aplicações",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0322.mediawiki",
+      "topics": [
+        "message-signing"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 029",
+          "url": "/2026-05-21-socratic-seminar-029",
+          "date": "2026-05-21",
+          "items": [
+            "<a href=\"https://www.paradigm.xyz/2026/05/pacts-protecting-your-bitcoin-from-a-quantum-sunset\">BIP-322 usage in PACTs for signed ownership proofs</a>"
+          ]
+        },
+        {
+          "title": "Seminário Socrático 028",
+          "url": "/2026-04-23-socratic-seminar-028",
+          "date": "2026-04-23",
+          "items": [
+            "<a href=\"https://github.com/bitcoin/bips/pull/2141\">BIP322: assinar mensagens provando controle de um UTXO (proof of funds)</a>"
+          ]
+        }
+      ]
+    },
+    "324": {
+      "title": "BIP324: Version 2 P2P Encrypted Transport Protocol",
+      "url": "/bips/324",
+      "layer": "Rede P2P",
+      "layer_id": "bips-rede-p2p",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0324.mediawiki",
+      "topics": [
+        "bip324"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 035",
+          "url": "/2026-11-26-socratic-seminar-035",
+          "date": "2026-11-26",
+          "items": [
+            "<a href=\"https://github.com/bitcoin/bips/pull/2301\">BIP333: BIP324 one-byte message type ID alias assignment</a>"
+          ]
+        },
+        {
+          "title": "Seminário Socrático 034",
+          "url": "/2026-10-22-socratic-seminar-034",
+          "date": "2026-10-22",
+          "items": [
+            "<a href=\"https://groups.google.com/g/bitcoindev/c/YjrkzS_Sjes\">BIP324: proposta de aliases dinâmicos para mensagens P2P</a>"
+          ]
+        },
+        {
+          "title": "Seminário Socrático 030",
+          "url": "/2026-06-18-socratic-seminar-030",
+          "date": "2026-06-18",
+          "items": [
+            "<a href=\"https://bitcoinops.org/en/newsletters/2026/06/05/#a-post-quantum-path-for-bip324\">Post-Quantum Path for BIP324 P2P Transport Encryption</a>"
+          ]
+        }
+      ]
+    },
+    "333": {
+      "title": "BIP333: BIP324 One-Byte Message Type ID Alias Assignment",
+      "url": "/bips/333",
+      "layer": "Rede P2P",
+      "layer_id": "bips-rede-p2p",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0333.md",
+      "topics": [
+        "bip324"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 035",
+          "url": "/2026-11-26-socratic-seminar-035",
+          "date": "2026-11-26",
+          "items": [
+            "<a href=\"https://github.com/bitcoin/bips/pull/2301\">BIP333: BIP324 one-byte message type ID alias assignment</a>"
+          ]
+        }
+      ]
+    },
+    "337": {
+      "title": "BIP337: Compressed Transactions",
+      "url": "/bips/337",
+      "layer": "API/RPC",
+      "layer_id": "bips-api-rpc",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0337.mediawiki",
+      "topics": [],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 024",
+          "url": "/2025-12-18-socratic-seminar-024",
+          "date": "2025-12-18",
+          "items": [
+            "<a href=\"https://github.com/bitcoin/bips/pull/2053\">BIP-337: fix incorrect reference</a>"
+          ]
+        }
+      ]
+    },
+    "341": {
+      "title": "BIP341: Taproot: SegWit version 1 spending rules",
+      "url": "/bips/341",
+      "layer": "Consenso (soft fork)",
+      "layer_id": "bips-consenso-soft-fork",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki",
+      "topics": [
+        "taproot"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 017",
+          "url": "/2025-05-29-socratic-seminar-017",
+          "date": "2025-05-29",
+          "items": [
+            "<a href=\"https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki\">BIP 341 specifies an additional witness data they call the annex.</a>"
+          ]
+        }
+      ]
+    },
+    "347": {
+      "title": "BIP347: OP_CAT in Tapscript",
+      "url": "/bips/347",
+      "layer": "Consenso (soft fork)",
+      "layer_id": "bips-consenso-soft-fork",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0347.mediawiki",
+      "topics": [
+        "op-cat"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 027",
+          "url": "/2026-03-19-socratic-seminar-027",
+          "date": "2026-03-19",
+          "items": [
+            "<a href=\"https://github.com/bitcoin/bips/commit/9fb88a11b75bc83e1953b4b5c50cbb04085524cc\">BIP-347: OP_CAT in Tapscript Update</a>"
+          ]
+        }
+      ]
+    },
+    "352": {
+      "title": "BIP352: Silent Payments",
+      "url": "/bips/352",
+      "layer": "Aplicações",
+      "layer_id": "bips-aplicações",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0352.mediawiki",
+      "topics": [
+        "silent-payments"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 029",
+          "url": "/2026-05-21-socratic-seminar-029",
+          "date": "2026-05-21",
+          "items": [
+            "<a href=\"https://github.com/bitcoin/bips/pull/2153\">bip352: clarify/fix specification to disallow sender to create outputs the receiver can’t find</a>"
+          ]
+        },
+        {
+          "title": "Seminário Socrático 027",
+          "url": "/2026-03-19-socratic-seminar-027",
+          "date": "2026-03-19",
+          "items": [
+            "<a href=\"https://github.com/bitcoin/bips/commit/249bdef156bc43073b0f184f4ad48a3a387a4c11\">BIP-352: Update for Silent Payments Reference Implementation</a>"
+          ]
+        }
+      ]
+    },
+    "353": {
+      "title": "BIP353: DNS Payment Instructions",
+      "url": "/bips/353",
+      "layer": "Aplicações",
+      "layer_id": "bips-aplicações",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0353.mediawiki",
+      "topics": [
+        "bip353"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 014",
+          "url": "/2025-02-27-socratic-seminar-014",
+          "date": "2025-02-27",
+          "items": [
+            "<a href=\"https://x.com/ConorOkus/status/1883935321676747156\">BIP353 human-readable bitcoin addresses on Bitcoin Design Guide</a>"
+          ]
+        },
+        {
+          "title": "Seminário Socrático 007",
+          "url": "/2024-07-18-socratic-seminar-007",
+          "date": "2024-07-18",
+          "items": [
+            "<a href=\"https://github.com/bitcoin/bips/pull/1551\">BIP353 aka DNS Payment Instructions merged</a>"
+          ]
+        }
+      ]
+    },
+    "360": {
+      "title": "BIP360: Pay-to-Merkle-Root (P2MR)",
+      "url": "/bips/360",
+      "layer": "Consenso (soft fork)",
+      "layer_id": "bips-consenso-soft-fork",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki",
+      "topics": [
+        "quantum"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 026",
+          "url": "/2026-02-19-socratic-seminar-026",
+          "date": "2026-02-19",
+          "items": [
+            "<a href=\"https://github.com/bitcoin/bips/pull/1670\">BIP 360 merged: Pay-to-Merkle-Root (P2MR) for quantum-resistant outputs</a>",
+            "<a href=\"https://groups.google.com/g/bitcoindev/c/some-thread-on-BIP360\">Discussion on post-quantum migration and BIP 360 updates</a>"
+          ]
+        },
+        {
+          "title": "Seminário Socrático 015",
+          "url": "/2025-03-20-socratic-seminar-015",
+          "date": "2025-03-20",
+          "items": [
+            "<a href=\"https://mailing-list.bitcoindevs.xyz/bitcoindev/8797807d-e017-44e2-b419-803291779007n@googlegroups.com/\">Update on BIP360 pay-to-quantum-resistant-hash (P2QRH)</a>"
+          ]
+        },
+        {
+          "title": "Seminário Socrático 012",
+          "url": "/2024-12-19-socratic-seminar-012",
+          "date": "2024-12-19",
+          "items": [
+            "<a href=\"https://github.com/bitcoin/bips/pull/1670\">BIP-360: P2QRH</a>"
+          ]
+        }
+      ]
+    },
+    "361": {
+      "title": "BIP361: Post Quantum Migration and Legacy Signature Sunset",
+      "url": "/bips/361",
+      "layer": "Consenso (soft fork)",
+      "layer_id": "bips-consenso-soft-fork",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0361.mediawiki",
+      "topics": [
+        "quantum"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 028",
+          "url": "/2026-04-23-socratic-seminar-028",
+          "date": "2026-04-23",
+          "items": [
+            "<a href=\"https://bip361.org/\">BIP 361 - Proposta de Migração Pós-Quântica</a>"
+          ]
+        }
+      ]
+    },
+    "375": {
+      "title": "BIP375: Sending Silent Payments with PSBTs",
+      "url": "/bips/375",
+      "layer": "Aplicações",
+      "layer_id": "bips-aplicações",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0375.mediawiki",
+      "topics": [
+        "silent-payments"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 034",
+          "url": "/2026-10-22-socratic-seminar-034",
+          "date": "2026-10-22",
+          "items": [
+            "<a href=\"https://github.com/bitcoin/bips/blob/master/bip-0375.mediawiki\">BIP375 em draft: envio de Silent Payments com PSBTv2 e provas DLEQ</a>"
+          ]
+        }
+      ]
+    },
+    "376": {
+      "title": "BIP376: Spending Silent Payment outputs with PSBTs",
+      "url": "/bips/376",
+      "layer": "Aplicações",
+      "layer_id": "bips-aplicações",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0376.mediawiki",
+      "topics": [
+        "silent-payments"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 028",
+          "url": "/2026-04-23-socratic-seminar-028",
+          "date": "2026-04-23",
+          "items": [
+            "<a href=\"https://x.com/i/status/2042727049484472407\">BIP376 publicado: Spending Silent Payment Outputs with PSBTs</a>"
+          ]
+        }
+      ]
+    },
+    "380": {
+      "title": "BIP380: Output Script Descriptors General Operation",
+      "url": "/bips/380",
+      "layer": "Aplicações",
+      "layer_id": "bips-aplicações",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0380.mediawiki",
+      "topics": [
+        "descriptors"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 027",
+          "url": "/2026-03-19-socratic-seminar-027",
+          "date": "2026-03-19",
+          "items": [
+            "<a href=\"https://github.com/bitcoin/bips/commit/41f99576308d192526093a39718fff842692d13c\">BIP-380/390/392: Silent Payment Output Script Descriptors</a>"
+          ]
+        }
+      ]
+    },
+    "393": {
+      "title": "BIP393: Output Script Descriptor Annotations",
+      "url": "/bips/393",
+      "layer": "Aplicações",
+      "layer_id": "bips-aplicações",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0393.mediawiki",
+      "topics": [
+        "descriptors"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 028",
+          "url": "/2026-04-23-socratic-seminar-028",
+          "date": "2026-04-23",
+          "items": [
+            "<a href=\"https://github.com/bitcoin/bips/blob/master/bip-0393.mediawiki\">BIP 393: Output Script Descriptor Annotations</a>"
+          ]
+        }
+      ]
+    },
+    "394": {
+      "title": "BIP394: rawtr() Output Script Descriptors",
+      "url": "/bips/394",
+      "layer": "Aplicações",
+      "layer_id": "bips-aplicações",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0394.mediawiki",
+      "topics": [
+        "descriptors"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 035",
+          "url": "/2026-11-26-socratic-seminar-035",
+          "date": "2026-11-26",
+          "items": [
+            "<a href=\"https://github.com/bitcoin/bips/pull/2251\">BIP394: rawtr() output script descriptor (no tweak, for describing outputs without internal structure)</a>"
+          ]
+        }
+      ]
+    },
+    "440": {
+      "title": "BIP440: Varops Budget For Script Runtime Constraint",
+      "url": "/bips/440",
+      "layer": "Consenso (soft fork)",
+      "layer_id": "bips-consenso-soft-fork",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0440.mediawiki",
+      "topics": [
+        "great-script-restoration"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 028",
+          "url": "/2026-04-23-socratic-seminar-028",
+          "date": "2026-04-23",
+          "items": [
+            "<a href=\"https://github.com/bitcoin/bips/blob/master/bip-0440.mediawiki\">BIP 440: Varops Budget for Script Runtime Constraint</a>"
+          ]
+        }
+      ]
+    },
+    "441": {
+      "title": "BIP441: Restoration of disabled script (Tapleaf 0xC2)",
+      "url": "/bips/441",
+      "layer": "Consenso (soft fork)",
+      "layer_id": "bips-consenso-soft-fork",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0441.mediawiki",
+      "topics": [
+        "great-script-restoration"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 028",
+          "url": "/2026-04-23-socratic-seminar-028",
+          "date": "2026-04-23",
+          "items": [
+            "<a href=\"https://github.com/bitcoin/bips/blob/master/bip-0441.mediawiki\">BIP 441: Restoration of Disabled Script (Tapleaf 0xC2)</a>"
+          ]
+        }
+      ]
+    },
+    "442": {
+      "title": "BIP442: OP_PAIRCOMMIT",
+      "url": "/bips/442",
+      "layer": "Consenso (soft fork)",
+      "layer_id": "bips-consenso-soft-fork",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0442.md",
+      "topics": [
+        "covenants"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 027",
+          "url": "/2026-03-19-socratic-seminar-027",
+          "date": "2026-03-19",
+          "items": [
+            "<a href=\"https://github.com/bitcoin/bips/commit/f61d4b8ba381829644c197e000db0834f15af643\">BIP-442: OP_PAIRCOMMIT Proposal</a>"
+          ]
+        }
+      ]
+    },
+    "448": {
+      "title": "BIP448: Taproot-native (Re)bindable Transactions",
+      "url": "/bips/448",
+      "layer": "Consenso (soft fork)",
+      "layer_id": "bips-consenso-soft-fork",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0448.md",
+      "topics": [
+        "covenants"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 033",
+          "url": "/2026-09-17-socratic-seminar-033",
+          "date": "2026-09-17",
+          "items": [
+            "<a href=\"https://bitcoinops.org/en/newsletters/2026/09/04/#bip448-and-csfs-ctv-demos-and-applications\">BIP-448, Ark OOR, covenants.diy e o atlas de casos de uso</a>\\"
+          ]
+        },
+        {
+          "title": "Seminário Socrático 029",
+          "url": "/2026-05-21-socratic-seminar-029",
+          "date": "2026-05-21",
+          "items": [
+            "<a href=\"https://x.com/i/status/2056397973454545168\">BIP448 / OP_TEMPLATEHASH ativando no Mutinynet (covenants)</a>"
+          ]
+        }
+      ]
+    },
+    "458": {
+      "title": "BIP458: Half-Aggregation of BIP 340 Signatures",
+      "url": "/bips/458",
+      "layer": "Aplicações",
+      "layer_id": "bips-aplicações",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0458.mediawiki",
+      "topics": [
+        "signature-aggregation"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 035",
+          "url": "/2026-11-26-socratic-seminar-035",
+          "date": "2026-11-26",
+          "items": [
+            "<a href=\"https://github.com/bitcoin/bips/pull/2205\">Cross-input signature aggregation BIPs: BIP458 (half-agg), BIP459 (DahLIAS), BIP460 (new witness version 2)</a>"
+          ]
+        }
+      ]
+    },
+    "459": {
+      "title": "BIP459: DahLIAS fully aggregated signatures for secp256k1",
+      "url": "/bips/459",
+      "layer": "Aplicações",
+      "layer_id": "bips-aplicações",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0459.mediawiki",
+      "topics": [
+        "signature-aggregation"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 035",
+          "url": "/2026-11-26-socratic-seminar-035",
+          "date": "2026-11-26",
+          "items": [
+            "<a href=\"https://github.com/bitcoin/bips/pull/2205\">Cross-input signature aggregation BIPs: BIP458 (half-agg), BIP459 (DahLIAS), BIP460 (new witness version 2)</a>",
+            "<a href=\"https://github.com/bitcoin/bips/pull/2210\">BIP459: DahLIAS</a>"
+          ]
+        }
+      ]
+    },
+    "460": {
+      "title": "BIP460: CISA for Taproot Key Path Spends in SegWit v2",
+      "url": "/bips/460",
+      "layer": "Consenso (soft fork)",
+      "layer_id": "bips-consenso-soft-fork",
+      "spec": "https://github.com/bitcoin/bips/blob/master/bip-0460.mediawiki",
+      "topics": [
+        "signature-aggregation"
+      ],
+      "discussions": [
+        {
+          "title": "Seminário Socrático 035",
+          "url": "/2026-11-26-socratic-seminar-035",
+          "date": "2026-11-26",
+          "items": [
+            "<a href=\"https://github.com/bitcoin/bips/pull/2205\">Cross-input signature aggregation BIPs: BIP458 (half-agg), BIP459 (DahLIAS), BIP460 (new witness version 2)</a>",
+            "<a href=\"https://github.com/bitcoin/bips/pull/2212\">BIP460: CISA for Taproot key path spends</a>"
+          ]
+        },
+        {
+          "title": "Seminário Socrático 032",
+          "url": "/2026-08-20-socratic-seminar-032",
+          "date": "2026-08-20",
+          "items": [
+            "<a href=\"https://github.com/fjahr/bips/blob/cf0d4f2142cd0504b16e86739167b1f7ab9a3a06/bip-XXXX.mediawiki\">CISA para gastos Taproot por key path: agregação half/full (draft BIP-460)</a>"
           ]
         }
       ]

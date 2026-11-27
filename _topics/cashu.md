@@ -1,6 +1,6 @@
 ---
 title: "Cashu"
-categories: ["Layer 2"]
+categories: ["Lightning e L2"]
 aliases: ["Cashu", "Nutshell", "eNuts", "CDK", "DotNut", "Boardwalk Cash"]
 case_sensitive_aliases: ["NUT"]
 see_also: ["ecash", "fedimint"]

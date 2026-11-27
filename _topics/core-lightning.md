@@ -1,6 +1,6 @@
 ---
 title: "Core Lightning"
-categories: ["Implementações", "Lightning Network"]
+categories: ["Implementações", "Lightning e L2"]
 aliases: ["Core Lightning", "CLN", "c-lightning", "runes/commando"]
 see_also: ["lnd", "ldk", "eclair"]
 ---

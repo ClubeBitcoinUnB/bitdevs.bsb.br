@@ -1,6 +1,6 @@
 ---
 title: "Liquid"
-categories: ["Layer 2"]
+categories: ["Lightning e L2"]
 case_sensitive_aliases: ["Liquid"]
 see_also: ["drivechains"]
 ---

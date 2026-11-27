@@ -1,6 +1,6 @@
 ---
 title: "Submarine swaps"
-categories: ["Lightning Network"]
+categories: ["Lightning e L2"]
 aliases: ["submarine swap", "Boltz", "swap in potentiam"]
 see_also: ["lsp"]
 ---

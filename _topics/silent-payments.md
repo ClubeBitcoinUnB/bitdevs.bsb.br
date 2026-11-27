@@ -1,7 +1,7 @@
 ---
 title: "Silent Payments (BIP352)"
 categories: ["Carteiras", "Privacidade"]
-aliases: ["silent payment", "BIP 352", "Silentium"]
+aliases: ["silent payment", "BIP 352", "Silentium", "BIP 375", "BIP 376", "BIP 392"]
 see_also: ["light-clients", "payjoin", "bip353"]
 ---
 

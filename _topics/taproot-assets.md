@@ -1,6 +1,6 @@
 ---
 title: "Taproot Assets"
-categories: ["Lightning Network", "Layer 2"]
+categories: ["Lightning e L2"]
 aliases: ["Taproot Asset"]
 see_also: ["lnd"]
 ---

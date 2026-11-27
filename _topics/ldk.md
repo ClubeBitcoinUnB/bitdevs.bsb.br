@@ -1,6 +1,6 @@
 ---
 title: "LDK"
-categories: ["Implementações", "Lightning Network"]
+categories: ["Implementações", "Lightning e L2"]
 aliases: ["LDK", "rust-lightning", "Lightning Dev Kit"]
 see_also: ["lnd", "core-lightning", "eclair", "bdk"]
 ---

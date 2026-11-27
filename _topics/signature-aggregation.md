@@ -1,7 +1,7 @@
 ---
 title: "Agregação de assinaturas"
 categories: ["Criptografia", "Consenso e soft forks"]
-aliases: ["signature aggregation", "agregação de assinaturas", "CISA", "half aggregation", "half-agg", "DahLIAS"]
+aliases: ["signature aggregation", "agregação de assinaturas", "CISA", "half aggregation", "half-agg", "DahLIAS", "BIP 458", "BIP 459", "BIP 460"]
 see_also: ["schnorr", "musig2"]
 ---
 

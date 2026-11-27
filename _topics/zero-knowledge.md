@@ -1,6 +1,6 @@
 ---
 title: "Provas de conhecimento zero"
-categories: ["Criptografia", "Layer 2"]
+categories: ["Criptografia", "Lightning e L2"]
 aliases: ["zero knowledge", "ZK", "ZKP", "ZKCP", "STARK", "SNARK", "rollup", "validity rollup"]
 see_also: ["bitvm", "proof-of-reserves"]
 ---

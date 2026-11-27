@@ -1,6 +1,6 @@
 ---
 title: "OP_CHECKTEMPLATEVERIFY (CTV)"
-categories: ["Script e covenants"]
+categories: ["Script e covenants", "Consenso e soft forks"]
 aliases: ["OP_CHECKTEMPLATEVERIFY", "CHECKTEMPLATEVERIFY", "OP_CTV", "CTV", "BIP 119"]
 see_also: ["covenants", "op-checksigfromstack", "vaults"]
 ---

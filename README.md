@@ -61,7 +61,16 @@ as `Taproot`.
 GitHub Pages doesn't run custom plugins, so the matching runs in `_lib/topics.rb`, which writes
 `_data/topic_index.json` (the topic pages) and `_data/topic_tags.json` (the links in posts). Commit
 both. **Run `make topics` after adding or editing a post or a topic**, otherwise the new post won't
-show up on the topic pages. To review aliases, `bundle exec ruby _lib/topics.rb --report` lists
+show up on the topic pages.
+
+BIPs aren't a category: like in Optech, each BIP number is an alias of the topic it's about
+(`BIP 352` in `silent-payments.md`). `/topics/` also lists every BIP cited in the posts, grouped by
+the layer the [BIPs repository](https://github.com/bitcoin/bips) gives it (consensus, P2P,
+applications...), with titles from `_data/bips.json`. Each cited BIP gets a page at `/bips/<number>`
+listing the meetups that cited it; `make topics` writes the files in `_bips/`, so don't edit them. Refresh that table with
+`bundle exec ruby _lib/topics.rb --update-bips` when new BIPs are cited.
+
+To review aliases, `bundle exec ruby _lib/topics.rb --report` lists
 every item each topic matched and `--unmatched` lists the items that matched none.
 
 ## Changing Site Data

@@ -1,6 +1,6 @@
 ---
 title: "Splicing"
-categories: ["Lightning Network"]
+categories: ["Lightning e L2"]
 aliases: ["splicing", "splice"]
 see_also: ["dual-funding"]
 ---

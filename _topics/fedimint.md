@@ -1,6 +1,6 @@
 ---
 title: "Fedimint"
-categories: ["Layer 2"]
+categories: ["Lightning e L2"]
 aliases: ["Fedimint", "Fedmint", "Fedi", "Free Madeira"]
 see_also: ["ecash", "cashu"]
 ---

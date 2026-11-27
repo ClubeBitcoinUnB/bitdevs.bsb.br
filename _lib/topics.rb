@@ -10,15 +10,20 @@
 # * _data/topic_tags.json: para cada post, os trechos de HTML a trocar para que o post aponte
 #   para os tópicos que menciona (usado por _layouts/post.html).
 #
+# O índice de BIPs em /topics/ usa os aliases "BIP <número>" dos tópicos e o título e a camada
+# de cada BIP em _data/bips.json, uma cópia da tabela do repositório bitcoin/bips.
+#
 # O GitHub Pages (build legado) não roda plugins próprios, então os dados são gerados aqui e
 # versionados. Rode `make topics` depois de criar ou editar um post ou um tópico.
 #
-# Uso: bundle exec ruby _lib/topics.rb [--report] [--unmatched]
-#   --report     lista cada item que casou com cada tópico, para revisar aliases;
-#   --unmatched  lista os itens que não casaram com nenhum tópico.
+# Uso: bundle exec ruby _lib/topics.rb [--report] [--unmatched] [--update-bips]
+#   --report       lista cada item que casou com cada tópico, para revisar aliases;
+#   --unmatched    lista os itens que não casaram com nenhum tópico;
+#   --update-bips  baixa de novo a tabela de BIPs para _data/bips.json.
 
 require "jekyll"
 require "json"
+require "net/http"
 
 module Topics
   LETTER = "\\p{L}_"
@@ -26,6 +31,32 @@ module Topics
 
   # Seções que não são discussão: aparecem em todo post e casariam com tudo.
   IGNORED_SECTIONS = /\A\s*(avisos|agradecimentos)\s*\z/i
+
+  BIP_ALIAS = /\ABIP[\s-]*0*(\d+)\z/i
+  BIP_MENTION = /(?<![\p{L}\p{N}_])BIP[\s-]?0*(\d+)(?!\d)/i
+  BIPS_README = "https://raw.githubusercontent.com/bitcoin/bips/master/README.mediawiki"
+
+  # Camadas da tabela do repositório de BIPs, na ordem do índice. BIPs sem camada usam o tipo.
+  BIP_LAYERS = {
+    "Consensus (soft fork)" => "Consenso (soft fork)",
+    "Consensus (hard fork)" => "Consenso (hard fork)",
+    "Peer Services" => "Rede P2P",
+    "Applications" => "Aplicações",
+    "API/RPC" => "API/RPC",
+    "Process" => "Processo",
+    "Informational" => "Informativos",
+  }.freeze
+
+  # Número => { title, layer, file } a partir do README.mediawiki do bitcoin/bips.
+  def self.parse_bips(readme)
+    readme.split(/\n\|-[^\n]*\n/).filter_map do |row|
+      m = row.match(/\A\| \[\[(bip-0*(\d+)\.\w+)\|\d+\]\]\n\|\s*([^\n]*)\n\|\s*([^\n]*)\n\|[^\n]*\n\|\s*([^\n]*)\n/)
+      next unless m
+
+      layer = m[3].strip.empty? ? m[5].strip : m[3].strip
+      [m[2], { "title" => m[4].strip, "layer" => layer, "file" => m[1] }]
+    end.to_h
+  end
 
   # Espaços e hífens num alias casam com espaço, hífen ou nada ("BIP 324" casa com "BIP324" e
   # "BIP-324"). Aliases que terminam em letra também casam com o plural ("covenants") e podem
@@ -107,8 +138,16 @@ module Topics
       end
     end
 
+    def update_bips
+      bips = Topics.parse_bips(Net::HTTP.get(URI(BIPS_README)).force_encoding("UTF-8"))
+      abort "Não consegui ler a tabela de BIPs em #{BIPS_README}" if bips.size < 100
+      write_json("_data/bips.json", bips.sort_by { |n, _| n.to_i }.to_h)
+      puts "#{bips.size} BIPs em _data/bips.json"
+    end
+
     def run(report: false, unmatched: false)
       by_slug = topics.to_h { |t| [t[:slug], t] }
+      bip_items = Hash.new { |h, k| h[k] = {} } # número => { post => [html] }, posts em ordem
       matcher = Matcher.new(topics)
       discussions = Hash.new { |h, k| h[k] = [] }
       tags = {}
@@ -123,6 +162,9 @@ module Topics
 
         each_item(post.content) do |paragraph, doc|
           original = inline_html(paragraph, doc)
+          plain_text(paragraph).scan(BIP_MENTION).flatten.uniq.each do |n|
+            (bip_items[n][post] ||= []) << original
+          end
           slugs = link_topics(paragraph, matcher, by_slug)
           if slugs.empty?
             orphans << "#{post.data["title"].sub("Seminário Socrático ", "#")}: #{original.gsub(/<[^>]+>/, "")[0, 140]}"
@@ -146,7 +188,7 @@ module Topics
         tags[post.relative_path] = swaps.to_a unless swaps.empty?
       end
 
-      write_json("_data/topic_index.json", index(discussions))
+      write_json("_data/topic_index.json", index(discussions).merge(bip_index(bip_items)))
       write_json("_data/topic_tags.json", tags)
       warn "Itens não encontrados no HTML do post (sem tag):\n  #{misses.join("\n  ")}" unless misses.empty?
       print_report(discussions) if report
@@ -182,7 +224,7 @@ module Topics
     end
 
     def plain_text(el)
-      return el.value.to_s if el.type == :text
+      return el.value.to_s if %i[text codespan].include?(el.type)
 
       el.children.map { |c| plain_text(c) }.join
     end
@@ -273,6 +315,66 @@ module Topics
       }
     end
 
+    # BIPs citados nos posts. Cada um ganha uma página em /bips/<número> com os itens dos
+    # encontros que o citam, como um tópico; o índice os agrupa pela camada do repositório.
+    # As páginas precisam de um arquivo em _bips/, então esses arquivos também são gerados.
+    def bip_index(bip_items)
+      path = File.join(@source, "_data/bips.json")
+      abort "Falta _data/bips.json: rode com --update-bips" unless File.exist?(path)
+      bips = JSON.parse(File.read(path))
+      topics_by_bip = Hash.new { |h, k| h[k] = [] }
+      topics.each do |t|
+        (t[:aliases] + t[:case_sensitive_aliases]).each do |a|
+          m = a.strip.match(BIP_ALIAS)
+          topics_by_bip[m[1]] |= [t[:slug]] if m
+        end
+      end
+
+      unknown = bip_items.keys - bips.keys
+      warn "BIPs citados que não estão em _data/bips.json: #{unknown.sort_by(&:to_i).join(", ")}" unless unknown.empty?
+      untopiced = (bip_items.keys & bips.keys) - topics_by_bip.keys
+      warn "BIPs citados sem tópico: #{untopiced.sort_by(&:to_i).join(", ")}" unless untopiced.empty?
+
+      listed = (bip_items.keys & bips.keys).sort_by(&:to_i)
+      layer_names = BIP_LAYERS.to_h { |layer, name| [layer, name] }
+      pages = listed.to_h do |n|
+        name = layer_names.fetch(bips[n]["layer"], bips[n]["layer"])
+        discussions = bip_items[n].map do |post, items|
+          { "title" => post.data["title"], "url" => post.url,
+            "date" => post.date.strftime("%Y-%m-%d"), "items" => items.uniq }
+        end
+        [n, { "title" => "BIP#{n}: #{bips[n]["title"]}", "url" => "/bips/#{n}", "layer" => name,
+              "layer_id" => "bips-#{Jekyll::Utils.slugify(name)}",
+              "spec" => "https://github.com/bitcoin/bips/blob/master/#{bips[n]["file"]}",
+              "topics" => topics_by_bip[n], "discussions" => discussions }]
+      end
+      write_bip_stubs(pages)
+
+      layers = BIP_LAYERS.filter_map do |layer, name|
+        rows = listed.select { |n| bips[n]["layer"] == layer }
+        next if rows.empty?
+
+        { "name" => name, "id" => "bips-#{Jekyll::Utils.slugify(name)}", "bips" => rows }
+      end
+      { "bip_layers" => layers, "bips" => pages }
+    end
+
+    # Um arquivo por BIP citado em _bips/, só com o número; o resto vem de topic_index.json.
+    def write_bip_stubs(pages)
+      dir = File.join(@source, "_bips")
+      FileUtils.mkdir_p(dir)
+      Dir[File.join(dir, "*.md")].each { |f| File.delete(f) unless pages.key?(File.basename(f, ".md")) }
+      pages.each do |n, page|
+        File.write(File.join(dir, "#{n}.md"), <<~MD)
+          ---
+          # Gerado por _lib/topics.rb a partir dos posts. Não edite: rode `make topics`.
+          number: "#{n}"
+          title: #{page["title"].to_json}
+          ---
+        MD
+      end
+    end
+
     def write_json(path, data)
       File.write(File.join(@source, path), "#{JSON.pretty_generate(data)}\n")
     end
@@ -288,4 +390,8 @@ module Topics
   end
 end
 
-Topics::Generator.new(File.expand_path("..", __dir__)).run(report: ARGV.include?("--report"), unmatched: ARGV.include?("--unmatched")) if $PROGRAM_NAME == __FILE__
+if $PROGRAM_NAME == __FILE__
+  generator = Topics::Generator.new(File.expand_path("..", __dir__))
+  generator.update_bips if ARGV.include?("--update-bips")
+  generator.run(report: ARGV.include?("--report"), unmatched: ARGV.include?("--unmatched"))
+end

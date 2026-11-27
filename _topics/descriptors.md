@@ -1,7 +1,7 @@
 ---
 title: "Descritores de script"
 categories: ["Carteiras"]
-aliases: ["descriptor", "BOSD"]
+aliases: ["descriptor", "BOSD", "BIP 380", "BIP 390", "BIP 392", "BIP 393", "BIP 394"]
 see_also: ["miniscript", "legacy-wallet"]
 ---
 

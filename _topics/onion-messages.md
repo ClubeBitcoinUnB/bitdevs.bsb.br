@@ -1,6 +1,6 @@
 ---
 title: "Onion messages e blinded paths"
-categories: ["Lightning Network", "Privacidade"]
+categories: ["Lightning e L2", "Privacidade"]
 aliases: ["onion message", "blinded path", "route blinding"]
 see_also: ["bolt12", "async-payments"]
 ---

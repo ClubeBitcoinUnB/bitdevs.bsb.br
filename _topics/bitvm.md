@@ -1,6 +1,6 @@
 ---
 title: "BitVM"
-categories: ["Layer 2"]
+categories: ["Lightning e L2"]
 aliases: ["BitVM", "Glock", "garbled circuit", "garbling"]
 case_sensitive_aliases: ["BABE"]
 see_also: ["zero-knowledge", "covenants"]

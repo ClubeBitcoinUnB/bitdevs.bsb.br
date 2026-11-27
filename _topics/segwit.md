@@ -1,7 +1,7 @@
 ---
 title: "SegWit"
 categories: ["Consenso e soft forks"]
-aliases: ["SegWit", "Segregated Witness", "BIP 141", "P2WSH", "P2WPKH", "bech32"]
+aliases: ["SegWit", "Segregated Witness", "BIP 141", "P2WSH", "P2WPKH", "bech32", "BIP 62"]
 see_also: ["taproot", "soft-forks"]
 ---
 

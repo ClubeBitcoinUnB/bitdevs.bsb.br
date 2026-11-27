@@ -1,6 +1,6 @@
 ---
 title: "Transaction pinning"
-categories: ["Mempool e relay", "Lightning Network"]
+categories: ["Mempool e relay", "Lightning e L2"]
 aliases: ["pinning"]
 see_also: ["truc", "package-relay", "rbf"]
 ---

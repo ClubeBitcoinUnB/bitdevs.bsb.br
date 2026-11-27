@@ -1,7 +1,7 @@
 ---
 title: "Consensus Cleanup (BIP54)"
 categories: ["Consenso e soft forks"]
-aliases: ["Consensus Cleanup", "BIP 54", "timewarp", "time warp"]
+aliases: ["Consensus Cleanup", "BIP 54", "timewarp", "time warp", "BIP 30", "BIP 34"]
 see_also: ["soft-forks", "propagation"]
 ---
 

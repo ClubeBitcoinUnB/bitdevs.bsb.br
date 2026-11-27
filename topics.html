@@ -6,7 +6,8 @@ permalink: /topics/
 <div class="Home">
     <p class="Home-about">
         Tudo o que já discutimos nos seminários, organizado por assunto. Cada tópico reúne os itens de
-        todos os encontros em que ele apareceu.
+        todos os encontros em que ele apareceu. Também dá para procurar pelo
+        <a href="#bips">número do BIP</a>.
     </p>
 
     {% for category in site.data.topic_index.categories %}
@@ -21,4 +22,21 @@ permalink: /topics/
             {% endfor %}
         </div>
     {% endfor %}
+
+    <div class="Home-posts Topics-bips" id="bips">
+        <h2 class="Home-posts-title">BIPs</h2>
+        <p>
+            Agrupados pela camada que o repositório de BIPs atribui a cada um.
+        </p>
+        {% for layer in site.data.topic_index.bip_layers %}
+            <h3 class="Home-posts-subtitle" id="{{ layer.id }}">{{ layer.name }}</h3>
+            {% for number in layer.bips %}
+                {% assign bip = site.data.topic_index.bips[number] %}
+                <div class="Home-posts-post">
+                    <a class="Home-posts-post-title" href="{{ bip.url | relative_url }}">{{ bip.title }}</a>
+                    <span class="Home-posts-post-date">({{ bip.discussions.size }})</span>
+                </div>
+            {% endfor %}
+        {% endfor %}
+    </div>
 </div>
